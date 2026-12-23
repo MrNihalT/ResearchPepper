@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "frameworks": { "next": "http://127.0.0.1:4400", "nuxt": "http://127.0.0.1:4500" },
+  "modes": ["csr", "ssr", "ssg", "isr"],
+  "networks": {
+    "fast": { "down_mbps_target": 10, "rtt_ms_target": 40 },
+    "slow": { "down_mbps_target": 1.6, "rtt_ms_target": 300 }
+  },
+  "cpu_slowdown": [1, 6],
+  "repeats": 5,
+  "viewport": { "width": 390, "height": 844 },
+  "action": "Playwright pointer click on Add Amber Lamp; measure pointerdown capture to visible Cart items 1 mutation",
+  "source_data_version": 1,
+  "isr_prewarm_reads": 2,
+  "order_seed": 202612234
+}
