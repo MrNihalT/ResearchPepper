@@ -220,6 +220,16 @@ Limitations/known failures: the double animation frame is a proxy, not a guarant
 Commit: pending v2 pre-outcome commit.
 Next: commit v2, collect 160 planned trials, audit and archive.
 
+## 2026-12-23T23:24:00+05:30 — Phase 14 supplement — Agent: Codex — Change ID: CHG-0030
+Goal: Measure a bounded scripted interaction under the main local profiles.
+Changed: 160 v2 raw JSON/traces, 32-cell derived summary and audit, compressed raw archive, `evidence/interaction-supplement.md`, and phase status.
+Reason: The researcher's full-study request and the Phase 14 interaction gate.
+Verification: 160/160 planned trials valid, five per cell, zero audit errors; raw archive SHA-256 `4fea42afe50207761cd70a1e574929be7b51155bb71cd185b33cfe33238aa9cd`; `python3 analysis/interaction_supplement.py` reproduces 32 cell summaries.
+Impact: Pointerdown-to-DOM and post-paint opportunity proxy milliseconds are measured, with the v1 pilot excluded.
+Limitations/known failures: the double-frame proxy reverses direction under CPU emulation despite slower DOM handling, so it cannot support an INP or slower-device benefit claim; freshness has one version-change cycle only.
+Commit: pending.
+Next: real-data sensitivity and backend-delay extension, then revise paper and audit replay.
+
 ## 2026-12-23T13:24:00+05:30 — Phases 13/17/18 — Agent: Codex — Change ID: CHG-0019
 Goal: Freeze the new main-study and model-validation design before outcome collection.
 Changed: `protocol/main-study.md`, `main-study.yaml`, `config/main-plan.json`, `model/main-policy.json`, new main harness/runner, `.gitignore`, and live phase status.
