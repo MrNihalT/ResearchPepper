@@ -1,0 +1,14 @@
+schema_version: 1
+status: pilot_only
+seed: 20261223
+frameworks: [next]
+modes: [csr, ssr, ssg, isr]
+workloads: [content, catalogue, interactive]
+networks:
+  fast: {down_mbps_target: 10, rtt_ms_target: 40}
+  slow: {down_mbps_target: 1.6, rtt_ms_target: 300}
+cpu_slowdown: [1, 6]
+viewport: {width: 390, height: 844}
+repetitions: 3
+navigation: direct_cold
+main_experiment: false

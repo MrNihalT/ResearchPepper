@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "seed": 20261223,
+  "article": {
+    "id": "article-001",
+    "title": "A Guide to Thoughtful Spaces",
+    "paragraphs": [
+      "A room can change with a small adjustment to light, proportion, or texture.",
+      "This fixed article is shared across rendering modes so the content comparison is controlled.",
+      "Products in the sample catalogue are synthetic and do not represent real inventory."
+    ]
+  },
+  "products": [
+    {
+      "id": "p-001",
+      "name": "Amber Lamp",
+      "category": "lighting",
+      "price_cents": 5795,
+      "description": "Amber Lamp is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-002",
+      "name": "Birch Lamp",
+      "category": "furniture",
+      "price_cents": 5525,
+      "description": "Birch Lamp is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-003",
+      "name": "Cedar Lamp",
+      "category": "decor",
+      "price_cents": 8375,
+      "description": "Cedar Lamp is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-004",
+      "name": "Dawn Lamp",
+      "category": "lighting",
+      "price_cents": 5707,
+      "description": "Dawn Lamp is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-005",
+      "name": "Elm Lamp",
+      "category": "furniture",
+      "price_cents": 8721,
+      "description": "Elm Lamp is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-006",
+      "name": "Fern Lamp",
+      "category": "decor",
+      "price_cents": 3306,
+      "description": "Fern Lamp is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-007",
+      "name": "Grove Lamp",
+      "category": "lighting",
+      "price_cents": 8028,
+      "description": "Grove Lamp is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-008",
+      "name": "Harbor Lamp",
+      "category": "furniture",
+      "price_cents": 2087,
+      "description": "Harbor Lamp is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-009",
+      "name": "Amber Chair",
+      "category": "decor",
+      "price_cents": 3570,
+      "description": "Amber Chair is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-010",
+      "name": "Birch Chair",
+      "category": "lighting",
+      "price_cents": 4021,
+      "description": "Birch Chair is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-011",
+      "name": "Cedar Chair",
+      "category": "furniture",
+      "price_cents": 4180,
+      "description": "Cedar Chair is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-012",
+      "name": "Dawn Chair",
+      "category": "decor",
+      "price_cents": 8434,
+      "description": "Dawn Chair is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-013",
+      "name": "Elm Chair",
+      "category": "lighting",
+      "price_cents": 9934,
+      "description": "Elm Chair is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-014",
+      "name": "Fern Chair",
+      "category": "furniture",
+      "price_cents": 9936,
+      "description": "Fern Chair is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-015",
+      "name": "Grove Chair",
+      "category": "decor",
+      "price_cents": 8026,
+      "description": "Grove Chair is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-016",
+      "name": "Harbor Chair",
+      "category": "lighting",
+      "price_cents": 8175,
+      "description": "Harbor Chair is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-017",
+      "name": "Amber Table",
+      "category": "furniture",
+      "price_cents": 4334,
+      "description": "Amber Table is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-018",
+      "name": "Birch Table",
+      "category": "decor",
+      "price_cents": 3080,
+      "description": "Birch Table is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-019",
+      "name": "Cedar Table",
+      "category": "lighting",
+      "price_cents": 7390,
+      "description": "Cedar Table is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-020",
+      "name": "Dawn Table",
+      "category": "furniture",
+      "price_cents": 7575,
+      "description": "Dawn Table is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-021",
+      "name": "Elm Table",
+      "category": "decor",
+      "price_cents": 1460,
+      "description": "Elm Table is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-022",
+      "name": "Fern Table",
+      "category": "lighting",
+      "price_cents": 2281,
+      "description": "Fern Table is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-023",
+      "name": "Grove Table",
+      "category": "furniture",
+      "price_cents": 5032,
+      "description": "Grove Table is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-024",
+      "name": "Harbor Table",
+      "category": "decor",
+      "price_cents": 7685,
+      "description": "Harbor Table is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-025",
+      "name": "Amber Shelf",
+      "category": "lighting",
+      "price_cents": 4900,
+      "description": "Amber Shelf is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-026",
+      "name": "Birch Shelf",
+      "category": "furniture",
+      "price_cents": 3134,
+      "description": "Birch Shelf is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-027",
+      "name": "Cedar Shelf",
+      "category": "decor",
+      "price_cents": 9014,
+      "description": "Cedar Shelf is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-028",
+      "name": "Dawn Shelf",
+      "category": "lighting",
+      "price_cents": 8606,
+      "description": "Dawn Shelf is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-029",
+      "name": "Elm Shelf",
+      "category": "furniture",
+      "price_cents": 4035,
+      "description": "Elm Shelf is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-030",
+      "name": "Fern Shelf",
+      "category": "decor",
+      "price_cents": 3424,
+      "description": "Fern Shelf is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-031",
+      "name": "Grove Shelf",
+      "category": "lighting",
+      "price_cents": 3305,
+      "description": "Grove Shelf is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-032",
+      "name": "Harbor Shelf",
+      "category": "furniture",
+      "price_cents": 7716,
+      "description": "Harbor Shelf is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-033",
+      "name": "Amber Vase",
+      "category": "decor",
+      "price_cents": 2406,
+      "description": "Amber Vase is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-034",
+      "name": "Birch Vase",
+      "category": "lighting",
+      "price_cents": 1966,
+      "description": "Birch Vase is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-035",
+      "name": "Cedar Vase",
+      "category": "furniture",
+      "price_cents": 8226,
+      "description": "Cedar Vase is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-036",
+      "name": "Dawn Vase",
+      "category": "decor",
+      "price_cents": 8493,
+      "description": "Dawn Vase is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-037",
+      "name": "Elm Vase",
+      "category": "lighting",
+      "price_cents": 3423,
+      "description": "Elm Vase is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-038",
+      "name": "Fern Vase",
+      "category": "furniture",
+      "price_cents": 1767,
+      "description": "Fern Vase is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-039",
+      "name": "Grove Vase",
+      "category": "decor",
+      "price_cents": 8096,
+      "description": "Grove Vase is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-040",
+      "name": "Harbor Vase",
+      "category": "lighting",
+      "price_cents": 5971,
+      "description": "Harbor Vase is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-041",
+      "name": "Amber Desk",
+      "category": "furniture",
+      "price_cents": 4714,
+      "description": "Amber Desk is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-042",
+      "name": "Birch Desk",
+      "category": "decor",
+      "price_cents": 6686,
+      "description": "Birch Desk is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-043",
+      "name": "Cedar Desk",
+      "category": "lighting",
+      "price_cents": 9704,
+      "description": "Cedar Desk is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-044",
+      "name": "Dawn Desk",
+      "category": "furniture",
+      "price_cents": 5065,
+      "description": "Dawn Desk is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-045",
+      "name": "Elm Desk",
+      "category": "decor",
+      "price_cents": 1796,
+      "description": "Elm Desk is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-046",
+      "name": "Fern Desk",
+      "category": "lighting",
+      "price_cents": 2887,
+      "description": "Fern Desk is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-047",
+      "name": "Grove Desk",
+      "category": "furniture",
+      "price_cents": 4556,
+      "description": "Grove Desk is a sample catalogue item for a controlled rendering study."
+    },
+    {
+      "id": "p-048",
+      "name": "Harbor Desk",
+      "category": "decor",
+      "price_cents": 7006,
+      "description": "Harbor Desk is a sample catalogue item for a controlled rendering study."
+    }
+  ]
+}

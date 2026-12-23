@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.nuxt/
+.output/
+coverage/
+data/raw/*
+!data/raw/.gitkeep
+references/source/*
+!references/source/README.md
+data/*.pdf
+data/*.jpg
+.DS_Store
+*.log
+tmp/
