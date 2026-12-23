@@ -1,0 +1,106 @@
+{
+  "kind": "supplementary_k6_http_load",
+  "expected_runs": 24,
+  "found_runs": 24,
+  "failures": [],
+  "config_sha256": "33afaaea0019ebb360017a019edc6ac9d0cdf349557ded65745ab56d32694641",
+  "file_hashes": {
+    "next-csr-1vu-r1": {
+      "meta_sha256": "f0447bd3cd78813274d4b00596e980e0ec6e55ece62cfd69d3a8babe8d032353",
+      "events_sha256": "e289f89f9b78cf4bd56393206afcc5b8aff501c8d295f769d77b58d5bee53f06"
+    },
+    "next-csr-20vu-r1": {
+      "meta_sha256": "156e3af9747b534c129708fa45d4da883feb69f3f2ce115431b807bead9e0a02",
+      "events_sha256": "9a3b75b1228033ff95ee75d8408a3546798352ea42a703d672fe46804170529b"
+    },
+    "next-csr-5vu-r1": {
+      "meta_sha256": "d92aa25fcd854e46315743b6ff2aface158a5fa432efa29bd074f0fc81f0c593",
+      "events_sha256": "e02915c7999184e5721ec2e2586d70b770755fd535c7cb0a6b10c0ca6099b42c"
+    },
+    "next-isr-1vu-r1": {
+      "meta_sha256": "58aa5c7f98cf031be9d68614ebe92dfe036a8d15d280c8a50c84da19dc4c501e",
+      "events_sha256": "11e6289edff8a9beb2a95af1ed5ac91db9cd0c581ae53b9442e212b4d06aeb39"
+    },
+    "next-isr-20vu-r1": {
+      "meta_sha256": "56d14e8ed8f80eaa4467fc55dd6a4a4d5bf086f94b67c3daab5cb134faf5adf6",
+      "events_sha256": "c4b07cd32913f73d32e7332ba2f0142d564b98ff4da10c814639670727f44f6b"
+    },
+    "next-isr-5vu-r1": {
+      "meta_sha256": "dab17b798db1068a3f3b250bbd6202f6f8d00aff69019708b66d3d3ecb7b9abe",
+      "events_sha256": "8d78ff2a6517f19ec7c6ce470a373291111bf204db5b873ba1ea4a9f92392b76"
+    },
+    "next-ssg-1vu-r1": {
+      "meta_sha256": "de50d7f1724d8b4fa49c46031d434856017d4bde9f44c9a0714092ab5ec314e5",
+      "events_sha256": "2e257212fb7b7cff27bc832e6416a1e3b0847a34413d60d2c62be3bcbc50fb3c"
+    },
+    "next-ssg-20vu-r1": {
+      "meta_sha256": "ea1380f21b1e53155afeea80d7e36f12129e72dc773271a4e0cd64739820bb15",
+      "events_sha256": "721f2f461e841ced9228f4ea416c1fc8ba7cbd366c5c8edf85d2af84e17f9720"
+    },
+    "next-ssg-5vu-r1": {
+      "meta_sha256": "41ab8dfe135c7e0c064f6890c8f7d77bcfd1a4aa77832a7f169d861feaa2613e",
+      "events_sha256": "13b0df4998b8e854be6c935c857d4fa9e6cae98dc7d4421a5b12981876fa6bc6"
+    },
+    "next-ssr-1vu-r1": {
+      "meta_sha256": "156119580c617477e7eb349271e459fc90b9294eb86df1b8bb67bbfbec6988e8",
+      "events_sha256": "4d516fd06ac2803cdd83bf962dcfa4b6a3461964f3d7e5b3447880a361e83d87"
+    },
+    "next-ssr-20vu-r1": {
+      "meta_sha256": "7057ae8447ba7dc5592f409d37585d50e56c7523a621d96824773c4bfc1c2f34",
+      "events_sha256": "fc9deab96193f461babcf16deef296c9f444ac4e6ae30a8830f144f2b7d49aaf"
+    },
+    "next-ssr-5vu-r1": {
+      "meta_sha256": "989854379dadbb26032fce43c9d0dc8e42ed52e82d8f68572e0319b682b82acd",
+      "events_sha256": "6c8f4444e7f3e1f765fdff978cb83d48c6b86c7e751dcb65e25e5b20cca5751b"
+    },
+    "nuxt-csr-1vu-r1": {
+      "meta_sha256": "4c14ca9e83404d3115c1db4c28776e31a9d1623c5c8727fef9aa5aadaf821700",
+      "events_sha256": "e71c2dec0dcadff42aaf4d85dc016f39307957b0e035cba2254116e2dd9d7f11"
+    },
+    "nuxt-csr-20vu-r1": {
+      "meta_sha256": "6e1b3aa3c5b142edd9eac2827447c953e4bd982ca7226dd65d47107e10f02492",
+      "events_sha256": "3226908b7d702361143bcd04ff1bc895815792ae66333fa7c1f66bd08dfb703e"
+    },
+    "nuxt-csr-5vu-r1": {
+      "meta_sha256": "325fea3f1ea3e28c0d1a4488c27f0927d4fc2ee3b25d95c222c62f8565cecaa8",
+      "events_sha256": "a95619417623201ab45cad5564744d2af820600880d2de242fade9283fe526e9"
+    },
+    "nuxt-isr-1vu-r1": {
+      "meta_sha256": "f4fc1a0fda909ee70ebce116fbe1b6697d37f3541a7fe7ca4de7daece2e55b8e",
+      "events_sha256": "16f69193e0f5a35d8e30230bcd6d95e32a0ae2a29ddce8cc13a21c8a86e58906"
+    },
+    "nuxt-isr-20vu-r1": {
+      "meta_sha256": "b2819a28a7b170d1eef13497a14e1073dd701f07b7938bc68c3a70593848f84c",
+      "events_sha256": "06572144baf2068a666fced651697e0c26b6732ab9956bad333ae33ff96d8e9a"
+    },
+    "nuxt-isr-5vu-r1": {
+      "meta_sha256": "9a97f01ed68c4c5b9f369594bbc781071aa474cd3f67aaa15921c85923b03b4e",
+      "events_sha256": "b9d2d5e751c49ab87ad34ad480d603df391ce9af4c64dee27a4716fa27c9fd32"
+    },
+    "nuxt-ssg-1vu-r1": {
+      "meta_sha256": "e677ea90775969af6b3afdf0da9b1a05a31d3efeab99a86ac56253ae4d8e8ea8",
+      "events_sha256": "2f50999f720a122b185b9739308b0997200d6d5a01596fe7243579efd49e1330"
+    },
+    "nuxt-ssg-20vu-r1": {
+      "meta_sha256": "9d7ed877d1c4329b8334c548cbd7f270330e296d0fd63b0a538acfeaa39171b4",
+      "events_sha256": "7ba72704f8007782a0854a428ad8648fe223705b88366a9f166978173e2250c8"
+    },
+    "nuxt-ssg-5vu-r1": {
+      "meta_sha256": "f9d74e951879f58fe4396acf3d592ee6f82ebc2ff22a97715c89dd23798ed25c",
+      "events_sha256": "775e3c3ec766a213b6e6d147dacc611a00c770c608aab27bb206e15d6fac91af"
+    },
+    "nuxt-ssr-1vu-r1": {
+      "meta_sha256": "8f8c20de49d6d3545dddb351ca42e990a69831149141fa744740ea3e47baac79",
+      "events_sha256": "9114f25579163eccb07970603bbc7b9322db458e37b38bf45070b99694ddb78a"
+    },
+    "nuxt-ssr-20vu-r1": {
+      "meta_sha256": "335c31445655a80b338116c6762a2ceec4a5089d36089b862a8047f54873f49b",
+      "events_sha256": "db77d8cf2629ae308c7c7ee4b63bf0684cef8d583346a482415dfa76e74b103e"
+    },
+    "nuxt-ssr-5vu-r1": {
+      "meta_sha256": "a4bcc73cdaa27752645a6a4d2c1219e5749d9306d57075bb3c615677a6461533",
+      "events_sha256": "b9ee50ee337c7257b1635fd13b2d00d0c95265a9e9f50c9d8efb7f98040f5fbe"
+    }
+  },
+  "limitations": "One 30-second measured window per cell; k6 and servers on one host. ps CPU percent is a sampled process statistic, not CPU time per request. k6 v2.4.0 warned that gracefulStop is unknown; the fixed 35-second run and window filter still applied."
+}

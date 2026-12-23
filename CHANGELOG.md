@@ -200,6 +200,16 @@ Limitations/known failures: one host, three repetitions, simulated throttling, n
 Commit: pending.
 Next: freeze this derived release, then run k6 load separately.
 
+## 2026-12-23T23:15:00+05:30 — Phase 15 supplement — Agent: Codex — Change ID: CHG-0028
+Goal: Measure bounded concurrent HTTP response behavior and process resources.
+Changed: 24 k6 raw JSON event streams and metadata, 24-cell derived table and audit, compressed archive, `evidence/load-supplement.md`, and phase status.
+Reason: Full local research request and the conditional Phase 15 gate.
+Verification: 24/24 cells exit 0; 29,995 measured-window requests with zero HTTP failures; 30 server/generator resource samples per cell. Archive SHA-256 `17dc3aa2ba55abb7cab0c35145f1c8d1ca10dd4dadf3c8d4364e00734a10855e`; `python3 analysis/load_supplement.py` reports zero audit failures.
+Impact: Local HTTP load p50/p95/p99 and sampled CPU/RSS are now measured, separately from browser render metrics.
+Limitations/known failures: one 30-second window/cell, fixed mode order, shared-host generator and server, no CDN or saturation breakpoint; k6 ignored nonfatal `gracefulStop` option.
+Commit: pending.
+Next: collect scripted interaction and real-data sensitivity, then revise the Word paper and replay all evidence.
+
 ## 2026-12-23T13:24:00+05:30 — Phases 13/17/18 — Agent: Codex — Change ID: CHG-0019
 Goal: Freeze the new main-study and model-validation design before outcome collection.
 Changed: `protocol/main-study.md`, `main-study.yaml`, `config/main-plan.json`, `model/main-policy.json`, new main harness/runner, `.gitignore`, and live phase status.
