@@ -1,5 +1,6 @@
 node_modules/
 .next/
+.next-delayed/
 .nuxt/
 .output/
 coverage/

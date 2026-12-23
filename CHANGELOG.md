@@ -250,6 +250,16 @@ Limitations/known failures: historical first-48-code snapshot, synthetic categor
 Commit: pending.
 Next: restore original builds, run backend-delay extension, revise manuscript and replay.
 
+## 2026-12-23T23:37:00+05:30 — Phase 11 extension protocol — Agent: Codex — Change ID: CHG-0033
+Goal: Measure the effect of an added 200 ms frontend-to-API path on page navigation under matched Next.js builds.
+Changed: separate Next build-directory option, baseline/delayed configuration, 80-visit randomized browser runner, protocol clarification and phase status.
+Reason: Complete the focused backend-path extension after the local load and UCI sensitivity studies.
+Verification: runner syntax and Git diff checks pass; baseline builds restored to original synthetic fixture after the UCI study. The existing Phase 11 probe verified a direct 200 ms proxy path, but the new browser outcomes have not yet been collected.
+Impact: adds a separate post-main backend-delay treatment; original main raw dataset remains unchanged.
+Limitations/known failures: Next.js only, loopback proxy, separate builds, no packet-level or CDN delay.
+Commit: pending pre-outcome commit.
+Next: commit protocol, build/start delayed instance, verify source paths and collect 80 visits.
+
 ## 2026-12-23T13:24:00+05:30 — Phases 13/17/18 — Agent: Codex — Change ID: CHG-0019
 Goal: Freeze the new main-study and model-validation design before outcome collection.
 Changed: `protocol/main-study.md`, `main-study.yaml`, `config/main-plan.json`, `model/main-policy.json`, new main harness/runner, `.gitignore`, and live phase status.

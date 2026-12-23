@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "framework": "next",
+  "origins": { "baseline": "http://127.0.0.1:4400", "delay200": "http://127.0.0.1:4401" },
+  "source_api": "http://127.0.0.1:4300",
+  "delayed_api_proxy": "http://127.0.0.1:4600",
+  "backend_delay_ms": 200,
+  "modes": ["csr", "ssr", "ssg", "isr"],
+  "workloads": ["catalogue", "interactive"],
+  "network": { "down_mbps_target": 10, "rtt_ms_target": 40 },
+  "cpu_slowdown": 1,
+  "repeats": 5,
+  "order_seed": 202612236,
+  "isr_prewarm_reads": 2,
+  "source_data_version": 1,
+  "fixture_sha256": "08e1b2755a6d47d99e2ae4fa346e606c8b4f2a56bb31cead0bd337bc95fad1fc",
+  "viewport": { "width": 390, "height": 844 }
+}
