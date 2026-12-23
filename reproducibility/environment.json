@@ -1,0 +1,24 @@
+{
+  "kind": "exploratory_pilot_environment",
+  "pilot_git_commit": "4aceb4881617ca223441c29b1a5ce7ada8de7bef",
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "node": "v24.22.1",
+  "python_analysis": "Python 3.15.1",
+  "chrome_browser_version_from_raw": "159.0.8154.113",
+  "plan_sha256": "0312e6a6c029ff73fcbaf3adb3f8d9fdde4b4b272889b91e3d8e630b575f67ef",
+  "config_sha256": "ca12ac0e2ea323aa65451f04ed2df477333c9ecb4388c39ac550f9d12253b0aa",
+  "api_fixture_file_sha256": "0a18cd33423c38f2da5bfd570671041ab98e4516750a45fa883ad342968ccd68",
+  "api_fixture_canonical_sha256_from_raw": "08e1b2755a6d47d99e2ae4fa346e606c8b4f2a56bb31cead0bd337bc95fad1fc",
+  "next_lock_sha256": "c5c48caf21154e246d8c0659b8779da36fe799d6e911625c89bf2fbb490e4740",
+  "nuxt_lock_sha256": "4b91d4f9be9050a8c82815515713cb2cbbc3dbd09e64dfac9ffb7088fcf7e254",
+  "raw_archive_sha256": "89d90bde7fb6050aa2282da9d1417699b35c9f7f60620950e39466bf1653d90c",
+  "raw_manifest_sha256": "36242948e686c97d332a503338c2469ca5aa518f2544270ce3935d6de2ae7d75",
+  "raw_file_count": 437,
+  "analysis_scripts": [
+    "analysis/analyze.py",
+    "analysis/plot.py",
+    "analysis/plot_columns.py"
+  ],
+  "scope": "local loopback, one host, exploratory pilot; no CDN or independent holdout"
+}

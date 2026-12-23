@@ -35,3 +35,9 @@ Decision: Freeze a 216-visit exploratory navigation pilot over Next.js and Nuxt 
 Reason: Phase 08 revealed non-equivalent first-request ISR/SWR states; Phase 10 measured enough profile separation for an exploratory pilot, but the nominal 6× CPU setting produced only about a 3× loop slowdown. A three-repeat matrix is inadequate for strong precise effects. This is a pilot scope reduction from Source A and requires researcher/supervisor review before submission.
 
 Evidence: `protocol/experiment-protocol.md` Phase 12 amendment; `config/pilot-plan.json` SHA-256 `0312e6a6c029ff73fcbaf3adb3f8d9fdde4b4b272889b91e3d8e630b575f67ef`.
+
+## 2026-12-23T13:15:00+05:30 — DEC-0006 — Codex — release commit pending
+
+Decision: Name Nihal T as sole manuscript author, as provided in chat, and omit affiliation because none was supplied. Prepare an editable four-page Word paper and PDF review render labeled as an exploratory pilot. Do not recast the 216-run pilot as the planned main experiment or claim an independently validated selection model.
+
+Reason: The researcher selected a pilot paper for review, confirmed the 25 December full-paper date, and supplied the sole author name. The measured three-repeat dataset and non-equivalent cache states do not support stronger claims. Final scientific approval, abstract eligibility, organizer formatting/submission instructions, and affiliation remain with the researcher/supervisor.

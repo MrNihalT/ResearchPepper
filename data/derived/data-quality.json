@@ -1,0 +1,23 @@
+{
+  "kind": "exploratory_pilot_data_quality",
+  "plan_sha256": "0312e6a6c029ff73fcbaf3adb3f8d9fdde4b4b272889b91e3d8e630b575f67ef",
+  "planned": 216,
+  "found_plan_rows": 216,
+  "valid": 216,
+  "missing_indices": [],
+  "duplicate_indices": [],
+  "errors": [],
+  "git_commits": [
+    "4aceb4881617ca223441c29b1a5ce7ada8de7bef"
+  ],
+  "browser_versions": [
+    "159.0.8154.113"
+  ],
+  "api_fixture_sha256": [
+    "08e1b2755a6d47d99e2ae4fa346e606c8b4f2a56bb31cead0bd337bc95fad1fc"
+  ],
+  "total_trial_duration_seconds": 498.74,
+  "median_trial_duration_seconds": 2.22,
+  "raw_observations_excluded": 2,
+  "exclusion_reason": "one pre-plan smoke observation and one focused freshness/interaction record; neither is part of the frozen 216-visit navigation plan"
+}

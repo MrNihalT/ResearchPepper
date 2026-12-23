@@ -12,3 +12,7 @@ data/*.jpg
 .DS_Store
 *.log
 tmp/
+paper/rendered/
+paper/contact-sheet.png
+__pycache__/
+*.pyc

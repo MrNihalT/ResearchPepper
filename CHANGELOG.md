@@ -99,3 +99,73 @@ Impact: this is a pilot revision, not a main-study protocol lock; no outcome pat
 Limitations/known failures: plan not yet executed; runtime, failure rate, and variance unknown.
 Commit: uncommitted
 Next: commit plan, stop extra proxy/server instances, run pilot from clean tree.
+
+## 2026-12-23T13:15:00+05:30 — Phase 12 — Agent: Codex — Change ID: CHG-0011
+Goal: Execute and audit the frozen randomized pilot.
+Changed: append-only raw navigation records/traces, `analysis/analyze.py`, derived validity/pair/summary tables, `evidence/pilot-audit.md`.
+Reason: DEC-0005 and Phase 12 pilot gate.
+Verification: collection from clean commit `4aceb48` completed 216/216 visits; all plan indices unique and valid, no missing or failed planned rows; total trial duration 498.74 s; 72 matched blocks; chronological quartile residual medians all 0 ms. Pre-plan smoke and separate focused record excluded from navigation analysis.
+Impact: pilot observations are exploratory and do not constitute a main experiment or power estimate.
+Limitations/known failures: three repetitions per cell, one host, loopback/CDP emulation, no Lighthouse.
+Commit: pending release commit
+Next: focused freshness probe and descriptive figures.
+
+## 2026-12-23T13:15:00+05:30 — Phase 14 — Agent: Codex — Change ID: CHG-0012
+Goal: Observe data freshness and cart readiness in both frameworks.
+Changed: `apps/next/benchmarks/focused.mjs` and one focused raw record.
+Reason: Phase 14 pilot path; Next ISR/Nuxt SWR require separate cache evidence.
+Verification: 14 response events show controlled post-change SSR version 2, SSG version 1, and stale version 1 then fresh version 2 on both cache routes; 24 cart probes reached a visible update. First attempt clicked before hydration and failed; retry loop at 25 ms produced the successful record.
+Impact: interaction gap median 26.55 ms is a polling-bound readiness proxy only, not INP.
+Limitations/known failures: one version-change sequence; initial cache warm-up included residue; no field responsiveness claim.
+Commit: pending release commit
+Next: analyze and report with cache caveats.
+
+## 2026-12-23T13:15:00+05:30 — Phase 16 — Agent: Codex — Change ID: CHG-0013
+Goal: Derive pilot summaries and reproducible narrow figures.
+Changed: `analysis/`, `data/derived/`, `figures/`, data dictionary.
+Reason: Report the frozen pilot without inferential overclaim.
+Verification: 72 summary rows with n=3, 72 paired block rows, 24 exploratory bootstrap rows; all 72 SSR–CSR and 72 SSG–CSR LCP differences negative; figure files regenerated and visually checked. `reproducibility/replay.py` later matched all four derived files from a clean temporary tree.
+Impact: paper uses within-framework descriptive medians and ranges.
+Limitations/known failures: no confirmatory inference or multiplicity-adjusted tests.
+Commit: pending release commit
+Next: prepare Word paper.
+
+## 2026-12-23T13:15:00+05:30 — Phase 20 — Agent: Codex — Change ID: CHG-0014
+Goal: Prepare a four-page editable pilot paper for Nihal T's review.
+Changed: `paper/build.py`, `paper/main.docx`, `paper/review.pdf`, `paper/review-notes.md`.
+Reason: User selected a pilot paper and supplied sole author name Nihal T.
+Verification: bundled Python and LibreOffice rendered 4 A4 pages; both figures, all pages, margins/fonts, two-column body, references and author were visually/structurally inspected. PDF text contains the key result, author and DOI. Word SHA-256 `aebb50192c1546c8f1bedec03c4b0cf6ebce03f1928ab58f162f166b78545e77`; PDF SHA-256 `a8dac45f6581b9dc6cbbbb5af4e6fc2edbdeaf68d5b7cf40add9e3452c1e9f67`.
+Impact: manuscript explicitly labels the study exploratory; no validated model contribution.
+Limitations/known failures: no affiliation supplied, organizer template/eligibility/cutoff route unconfirmed, author scientific review pending.
+Commit: pending release commit
+Next: author and venue review.
+
+## 2026-12-23T13:15:00+05:30 — Phase 21 — Agent: Codex — Change ID: CHG-0015
+Goal: Package and replay raw evidence without modifying observations.
+Changed: `reproducibility/package_raw.py`, `verify_raw.py`, `replay.py`, `environment.json`, archive/manifest, audit and README.
+Reason: Phase 21 traceability and handoff requirement.
+Verification: 437 archive files each matched manifest checksum; 7,390,968-byte archive SHA-256 `89d90bde7fb6050aa2282da9d1417699b35c9f7f60620950e39466bf1653d90c`; isolated temporary replay matched SHA-256 of all four derived files. Python compilation, JS syntax and `git diff --check` passed. Manuscript claim/source mapping documented in `evidence/pilot-audit.md`.
+Impact: released data are independently rerunnable by a person with the repository and Python.
+Limitations/known failures: same agent performed the script and manuscript audit; independent human review remains open.
+Commit: pending release commit
+Next: freeze release commit and seek researcher/organizer review of the pilot package.
+
+## 2026-12-23T13:18:00+05:30 — Phase 20 — Agent: Codex — Change ID: CHG-0016
+Goal: Keep figures with captions and complete references within the final four-page render.
+Changed: `paper/build.py`, regenerated `paper/main.docx` and `paper/review.pdf`.
+Reason: Visual review found a figure/caption page split and a reference split across columns.
+Verification: re-rendered four A4 pages and visually inspected the final affected pages; figure captions and each citation now stay with their content. Final Word SHA-256 `9a935e66b0bf721b66cc20cd6ada437f19cf1b8efd703da383039b4f067ecc92`; final PDF SHA-256 `b6877b9e66f8c30c6f2ea0ffdd4569b2f6429d9dd37cf06256f9d5ebaf183190`. These supersede the preliminary CHG-0014 hashes.
+Impact: no result or claim changed.
+Limitations/known failures: author and organizer review still pending.
+Commit: pending release commit
+Next: commit and hand off the review package.
+
+## 2026-12-23T13:20:00+05:30 — Phase 21 — Agent: Codex — Change ID: CHG-0017
+Goal: Normalize released CSV line endings for a clean Git diff.
+Changed: `analysis/analyze.py` and three `data/derived/*.csv` files.
+Reason: `git diff --cached --check` flagged Python CSV's default CRLF as trailing whitespace.
+Verification: derived files regenerated with LF, isolated replay matched all four released derived hashes, figures regenerated without numerical changes, staged diff check passed.
+Impact: no observation, numerical result, or manuscript claim changed.
+Limitations/known failures: independent human review remains open.
+Commit: pending release commit
+Next: freeze release commit.

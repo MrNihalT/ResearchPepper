@@ -5,7 +5,7 @@
 **Created:** 2026-12-22  
 **Target venue:** International Conference on Emerging Trends in Computer Science and Information Technology (ICETCSIT 2027), St. Xavier's Arts and Science College, Calicut, as identified in the researcher-supplied conference poster. The organizer's website confirms the college identity, but this exact poster has not been independently located on its site.  
 **Full-paper deadline:** 2026-12-25 as printed on the poster. The cutoff **time/timezone and full-paper upload route are not shown** and must be confirmed with the organizer.  
-**Status:** Urgent planning; no implementation or experimental results are claimed.  
+**Status (2026-12-23):** Exploratory two-framework pilot measured and audited; four-page Word draft prepared for Nihal T's review. Main experiment and held-out model validation remain open. See live phase updates below and `PROGRESS.md`.
 **Owner:** Nihal T. The researcher and supervisor make scientific scope, authorship, and submission decisions.
 
 > **How to use this file:** Place `CODEX.md` at the root of the research repository. Every Codex or Claude session starts by reading it, the two source PDFs, and the current repository state. For the December 25 target, follow the deadline mode below before the long-term phase map. Pass evidence gates and append a handoff entry before switching agents. A checked box means the named evidence exists and has been reviewed; generated code alone is not completion.
@@ -152,6 +152,17 @@ This section is updated when phase evidence changes. The table above records the
 | 2026-12-23 | 10 — Client network and device | Passed for target separation | `evidence/profile-calibration.json` shows fast/slow network and nominal 1×/6× CPU settings separated empirically. Actual CPU loop ratio was about 3×, not 6×. Failed short-loop attempt retained; CHG-0008. |
 | 2026-12-23 | 11 — Backend path and cache | Passed for local focused paths | A 200 ms delay proxy added median 209 ms to SSR document response and about 1 ms to CSR document response; `evidence/backend-path.json`. Cache states defined in `benchmarks/cache-states.md`; CDN absent; CHG-0009. |
 | 2026-12-23 | 12 — Pilot and protocol lock | In progress | Pilot-only amendment excludes non-equivalent ISR/SWR first visits from balanced navigation; 216 randomized visits frozen in `config/pilot-plan.json` hash `0312e6a6c029ff73fcbaf3adb3f8d9fdde4b4b272889b91e3d8e630b575f67ef`. Runtime/failure analysis pending; CHG-0010. |
+| 2026-12-23 | 12 — Pilot and protocol lock | Pilot passed; main lock open | From clean commit `4aceb48`, 216/216 planned visits were collected, unique, valid; total trial duration 498.74 s. The three-repeat pilot cannot provide a credible main-study power estimate. `evidence/pilot-audit.md`; CHG-0011. |
+| 2026-12-23 | 13 — Main browser experiment | Not started | The released archive is the exploratory pilot, not a confirmatory main-run dataset. A fresh protocol, repetitions, and holdout are required. |
+| 2026-12-23 | 14 — Freshness/hydration | Focused probe passed with limits | One version-change sequence: SSR fresh, SSG unchanged, Next ISR/Nuxt SWR stale then fresh; 24 cart readiness probes. No INP or full hydration distribution. `evidence/pilot-audit.md`; CHG-0012. |
+| 2026-12-23 | 15 — Concurrent load | Deferred conditional | No k6/server saturation study under the December 25 pilot priority. |
+| 2026-12-23 | 16 — Statistical analysis | Exploratory derivation passed; full gate open | 72 cell summaries, 72 paired blocks, 24 descriptive bootstrap intervals, figures; all four derived outputs matched a clean temporary replay. Three repeats are not confirmatory. `data/derived/`, `figures/`; CHG-0013. |
+| 2026-12-23 | 17 — Selection model | Proposal only | `model/selector.py` is a transparent unvalidated design-time rule written after pilot outcomes; no trained utility or performance claim. |
+| 2026-12-23 | 18 — Independent validation | Not started | No held-out scenario dataset or measured policy regret/win rate. The paper makes no model-benefit claim. |
+| 2026-12-23 | 19 — Results viewer | Deferred conditional | No dashboard needed for the December 25 pilot. |
+| 2026-12-23 | 20 — Manuscript | Pilot draft ready for author review | `paper/main.docx` and `paper/review.pdf` render as four A4 pages; two columns, margins/fonts, figures and citations checked visually. Authorship is Nihal T only; affiliation was not supplied. `paper/review-notes.md`; CHG-0014. |
+| 2026-12-23 | 21 — Research audit | Scripted replay passed; human audit open | 437 archived files checksum-verified; isolated replay matched four derived output hashes. Claim/source audit in `evidence/pilot-audit.md`; no independent person has reviewed it. CHG-0015. |
+| 2026-12-23 | 22 — Submission package | Pending organizer and author | Word/PDF and evidence prepared, but abstract eligibility, pilot-paper acceptance, upload route, cutoff time, complete template, author scientific approval remain unconfirmed. No submission attempted. |
 
 ## 4. Study design to freeze in Phase 02
 
