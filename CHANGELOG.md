@@ -210,6 +210,16 @@ Limitations/known failures: one 30-second window/cell, fixed mode order, shared-
 Commit: pending.
 Next: collect scripted interaction and real-data sensitivity, then revise the Word paper and replay all evidence.
 
+## 2026-12-23T23:18:00+05:30 — Phase 14 protocol correction — Agent: Codex — Change ID: CHG-0029
+Goal: Correct the interaction endpoint before the full scripted-click matrix.
+Changed: v2 interaction config and runner, protocol amendment, v1 pilot archive and defect note, new raw namespace.
+Reason: The first runner stopped at a DOM mutation, which may precede display; it did not match the planned visible-update proxy.
+Verification: 21 initial attempts preserved (20 DOM-timing values, one interruption failure) in archive SHA-256 `708964758c4417a0577bbd9e9265d53895a5f5e44d43a70425f564442381e2f3`; v2 code syntax and Git diff checks pass.
+Impact: v1 values are excluded; v2 will report a post-paint opportunity proxy rather than field INP or exact pixel presentation.
+Limitations/known failures: the double animation frame is a proxy, not a guaranteed presentation timestamp.
+Commit: pending v2 pre-outcome commit.
+Next: commit v2, collect 160 planned trials, audit and archive.
+
 ## 2026-12-23T13:24:00+05:30 — Phases 13/17/18 — Agent: Codex — Change ID: CHG-0019
 Goal: Freeze the new main-study and model-validation design before outcome collection.
 Changed: `protocol/main-study.md`, `main-study.yaml`, `config/main-plan.json`, `model/main-policy.json`, new main harness/runner, `.gitignore`, and live phase status.

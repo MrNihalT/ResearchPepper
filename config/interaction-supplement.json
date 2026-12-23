@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "frameworks": { "next": "http://127.0.0.1:4400", "nuxt": "http://127.0.0.1:4500" },
   "modes": ["csr", "ssr", "ssg", "isr"],
   "networks": {
@@ -9,7 +9,7 @@
   "cpu_slowdown": [1, 6],
   "repeats": 5,
   "viewport": { "width": 390, "height": 844 },
-  "action": "Playwright pointer click on Add Amber Lamp; measure pointerdown capture to visible Cart items 1 mutation",
+  "action": "Playwright pointer click on Add Amber Lamp; measure pointerdown capture to the second animation-frame callback after Cart items 1 DOM mutation (post-paint opportunity proxy)",
   "source_data_version": 1,
   "isr_prewarm_reads": 2,
   "order_seed": 202612234

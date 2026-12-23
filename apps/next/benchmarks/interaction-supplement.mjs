@@ -9,7 +9,7 @@ const root = resolve(import.meta.dirname, '../../..');
 const bytes = readFileSync(join(root, 'config/interaction-supplement.json'));
 const config = JSON.parse(bytes);
 const configHash = createHash('sha256').update(bytes).digest('hex');
-const rawDir = join(root, 'data/supplement/interaction/raw');
+const rawDir = join(root, 'data/supplement/interaction/v2/raw');
 mkdirSync(rawDir, { recursive: true });
 assert.equal(execFileSync('git', ['status', '--porcelain'], { cwd: root, encoding: 'utf8' }).trim(), '', 'commit protocol and code before outcomes');
 const gitCommit = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root, encoding: 'utf8' }).trim();
@@ -54,26 +54,30 @@ try {
       await page.getByTestId('meaningful-content').waitFor();
       assert.equal(await page.locator('[data-version]').getAttribute('data-version'), '1');
       await page.evaluate(() => {
-        window.__interaction = { pointerdown_ms: null, update_ms: null, event_entries: [] };
+        window.__interaction = { pointerdown_ms: null, update_ms: null, paint_opportunity_ms: null, event_entries: [] };
         const button = document.querySelector('[aria-label="Add Amber Lamp"]');
         const output = document.querySelector('output');
         if (!button || !output) throw new Error('control/output missing');
         button.addEventListener('pointerdown', () => { window.__interaction.pointerdown_ms = performance.now(); }, { capture: true, once: true });
         new MutationObserver(() => {
-          if (window.__interaction.update_ms == null && /Cart items 1/.test(output.textContent)) window.__interaction.update_ms = performance.now();
+          if (window.__interaction.update_ms == null && /Cart items 1/.test(output.textContent)) {
+            window.__interaction.update_ms = performance.now();
+            requestAnimationFrame(() => requestAnimationFrame(() => { window.__interaction.paint_opportunity_ms = performance.now(); }));
+          }
         }).observe(output, { childList: true, characterData: true, subtree: true });
         try { new PerformanceObserver(list => { for (const e of list.getEntries()) window.__interaction.event_entries.push({ name: e.name, duration_ms: e.duration, start_time_ms: e.startTime, processing_start_ms: e.processingStart, processing_end_ms: e.processingEnd }); }).observe({ type: 'event', buffered: true, durationThreshold: 16 }); } catch { /* Unsupported Event Timing is recorded as empty. */ }
       });
       await page.getByRole('button', { name: 'Add Amber Lamp' }).click();
       await page.getByText('Cart items 1').waitFor({ timeout: 10000 });
-      await page.waitForTimeout(100);
+      await page.waitForFunction(() => window.__interaction?.paint_opportunity_ms != null, null, { timeout: 10000 });
       result = await page.evaluate(() => ({ ...window.__interaction, visible_output: document.querySelector('output')?.textContent ?? null }));
-      if (result.pointerdown_ms == null || result.update_ms == null || result.update_ms < result.pointerdown_ms) throw new Error('missing or invalid timing marks');
+      if (result.pointerdown_ms == null || result.update_ms == null || result.paint_opportunity_ms == null || result.update_ms < result.pointerdown_ms || result.paint_opportunity_ms < result.update_ms) throw new Error('missing or invalid timing marks');
       result.pointerdown_to_update_ms = result.update_ms - result.pointerdown_ms;
+      result.pointerdown_to_paint_opportunity_ms = result.paint_opportunity_ms - result.pointerdown_ms;
     } catch (cause) { error = String(cause); }
     finally { await context.tracing.stop({ path: traceFile }); await context.close(); }
-    const record = { id, started_at: started, finished_at: new Date().toISOString(), order_index: orderIndex, framework, mode, network, cpu, repeat, config_sha256: configHash, git_commit: gitCommit, fixture_sha256: health.fixture_sha256, browser_version: browser.version(), response_status: responseStatus, prewarm, result, error, trace_path: `data/supplement/interaction/raw/${id}.zip` };
+    const record = { id, started_at: started, finished_at: new Date().toISOString(), order_index: orderIndex, framework, mode, network, cpu, repeat, config_sha256: configHash, git_commit: gitCommit, fixture_sha256: health.fixture_sha256, browser_version: browser.version(), response_status: responseStatus, prewarm, result, error, trace_path: `data/supplement/interaction/v2/raw/${id}.zip` };
     writeFileSync(file, `${JSON.stringify(record, null, 2)}\n`, { flag: 'wx' });
-    process.stdout.write(`${id}: ${result?.pointerdown_to_update_ms?.toFixed(2) ?? 'invalid'} ms\n`);
+    process.stdout.write(`${id}: ${result?.pointerdown_to_paint_opportunity_ms?.toFixed(2) ?? 'invalid'} ms paint proxy\n`);
   }
 } finally { await browser.close(); }
