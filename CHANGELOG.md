@@ -240,6 +240,16 @@ Limitations/known failures: historical UK transaction data, first 48 codes are a
 Commit: pending pre-outcome commit.
 Next: commit protocol, rebuild both apps against separate source API, check parity, collect 96 visits.
 
+## 2026-12-23T23:35:00+05:30 — Real-data sensitivity — Agent: Codex — Change ID: CHG-0032
+Goal: Audit the public-data product-content extension without changing the original main result.
+Changed: 96 UCI-backed raw JSON/traces, 32-cell and matched synthetic comparison tables, compressed archive, `evidence/realdata-supplement.md`, and phase status.
+Reason: Researcher-authorized public dataset extension under the frozen post-main protocol.
+Verification: 96/96 valid visits and traces, no source/product/price/cache mismatch; archive SHA-256 `81419ab181414a6c59a4a589912febf2369d1117d6613e971f1e526acd171a48`; `python3 analysis/realdata_supplement.py` reports zero audit errors.
+Impact: bounded content sensitivity suggests the broad local CSR gap persists; small near ties among other modes vary.
+Limitations/known failures: historical first-48-code snapshot, synthetic categories, separate app build/code revision, three repeats, one host; not a causal dataset effect or external model validation.
+Commit: pending.
+Next: restore original builds, run backend-delay extension, revise manuscript and replay.
+
 ## 2026-12-23T13:24:00+05:30 — Phases 13/17/18 — Agent: Codex — Change ID: CHG-0019
 Goal: Freeze the new main-study and model-validation design before outcome collection.
 Changed: `protocol/main-study.md`, `main-study.yaml`, `config/main-plan.json`, `model/main-policy.json`, new main harness/runner, `.gitignore`, and live phase status.
