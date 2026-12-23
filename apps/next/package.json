@@ -1,0 +1,22 @@
+{
+  "name": "rendering-research-next",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1 -p 4400",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "engines": {
+    "node": "24.22.1"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "kind": "implementation_equivalence_audit_not_performance_result",
+  "generated_at": "2026-12-23T07:06:54.534Z",
+  "git_commit": "59e6f0de7409e0aada821ef7b380dd781930c2f1",
+  "api_fixture_sha256": "08e1b2755a6d47d99e2ae4fa346e606c8b4f2a56bb31cead0bd337bc95fad1fc",
+  "source_css_sha256": "e1bcb5ba5e848d042cafc4a49436af475423a403d6516b8f3cc5f554b610dd38",
+  "caveat": "Nuxt local SWR is first-request generated; Next ISR is build-time generated. Document byte sizes are diagnostic only and not a balanced performance metric.",
+  "rows": [
+    {
+      "mode": "csr",
+      "workload": "content",
+      "same_text": true,
+      "same_card_count": true,
+      "next_version": "1",
+      "nuxt_version": "1",
+      "next_document_bytes": 6738,
+      "nuxt_document_bytes": 890
+    },
+    {
+      "mode": "csr",
+      "workload": "catalogue",
+      "same_text": true,
+      "same_card_count": true,
+      "next_version": "1",
+      "nuxt_version": "1",
+      "next_document_bytes": 6748,
+      "nuxt_document_bytes": 890
+    },
+    {
+      "mode": "csr",
+      "workload": "interactive",
+      "same_text": true,
+      "same_card_count": true,
+      "next_version": "1",
+      "nuxt_version": "1",
+      "next_document_bytes": 6763,
+      "nuxt_document_bytes": 890
+    },
+    {
+      "mode": "ssr",
+      "workload": "content",
+      "same_text": true,
+      "same_card_count": true,
+      "next_version": "1",
+      "nuxt_version": "1",
+      "next_document_bytes": 7513,
+      "nuxt_document_bytes": 2107
+    },
+    {
+      "mode": "ssr",
+      "workload": "catalogue",
+      "same_text": true,
+      "same_card_count": true,
+      "next_version": "1",
+      "nuxt_version": "1",
+      "next_document_bytes": 11231,
+      "nuxt_document_bytes": 5727
+    },
+    {
+      "mode": "ssr",
+      "workload": "interactive",
+      "same_text": true,
+      "same_card_count": true,
+      "next_version": "1",
+      "nuxt_version": "1",
+      "next_document_bytes": 12987,
+      "nuxt_document_bytes": 7404
+    },
+    {
+      "mode": "ssg",
+      "workload": "content",
+      "same_text": true,
+      "same_card_count": true,
+      "next_version": "1",
+      "nuxt_version": "1",
+      "next_document_bytes": 7586,
+      "nuxt_document_bytes": 1904
+    },
+    {
+      "mode": "ssg",
+      "workload": "catalogue",
+      "same_text": true,
+      "same_card_count": true,
+      "next_version": "1",
+      "nuxt_version": "1",
+      "next_document_bytes": 11304,
+      "nuxt_document_bytes": 3751
+    },
+    {
+      "mode": "ssg",
+      "workload": "interactive",
+      "same_text": true,
+      "same_card_count": true,
+      "next_version": "1",
+      "nuxt_version": "1",
+      "next_document_bytes": 13017,
+      "nuxt_document_bytes": 5430
+    },
+    {
+      "mode": "isr",
+      "workload": "content",
+      "same_text": true,
+      "same_card_count": true,
+      "next_version": "1",
+      "nuxt_version": "1",
+      "next_document_bytes": 7583,
+      "nuxt_document_bytes": 1811
+    },
+    {
+      "mode": "isr",
+      "workload": "catalogue",
+      "same_text": true,
+      "same_card_count": true,
+      "next_version": "1",
+      "nuxt_version": "1",
+      "next_document_bytes": 11301,
+      "nuxt_document_bytes": 3658
+    },
+    {
+      "mode": "isr",
+      "workload": "interactive",
+      "same_text": true,
+      "same_card_count": true,
+      "next_version": "1",
+      "nuxt_version": "1",
+      "next_document_bytes": 13014,
+      "nuxt_document_bytes": 5337
+    }
+  ]
+}

@@ -15,3 +15,11 @@ Decision: Freeze `protocol/experiment-protocol.md` v0.1 and `experiment.yaml` fo
 Reason: The supplied abstract calls for varied environments and a model; the December 25 critical path requires a bounded, honest experiment. Three repetitions estimate feasibility and variance only. Any later main-run design must be logged before viewing its outcomes.
 
 Open: The organizer route, cutoff, and eligibility need human confirmation. The supervisor/researcher owns any change to the abstract's two-framework scope.
+
+## 2026-12-23T12:38:00+05:30 — DEC-0003 — Codex — uncommitted
+
+Decision: Label Nuxt's local `swr: 5` route as regeneration-like caching in the implementation and dataset. It may be compared with Next.js ISR only under explicitly matched warm-cache and post-expiry states. The first-request state is non-equivalent because Nuxt generates then while Next.js pre-generates at build time. Keep both observed mechanisms in the audit; do not claim native CDN ISR on the Node server.
+
+Reason: Nuxt 4 rendering documentation describes Node-server SWR caching and distinguishes CDN ISR; production response and freshness tests confirm local stale-while-revalidate behavior. Next.js production build lists its ISR routes as prerendered.
+
+Source: https://nuxt.com/docs/4.x/guide/concepts/rendering and https://nextjs.org/docs/app/guides/incremental-static-regeneration; `evidence/mode-verification.md`.

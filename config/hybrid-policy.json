@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "frozen_at": "2026-12-23T12:38:00+05:30",
+  "status": "pre_outcome_policy",
+  "fixed_global_candidates": ["csr", "ssr", "ssg", "isr"],
+  "manual_hybrid": {
+    "content": "ssg",
+    "catalogue": "isr",
+    "interactive": "csr"
+  },
+  "manual_rationale": {
+    "content": "Public article can be built once because routine freshness is not required.",
+    "catalogue": "Shared product list benefits from cached HTML while allowing eventual freshness.",
+    "interactive": "Cart and search are user-driven; client rendering avoids pretending to prerender personal state."
+  },
+  "model_eligible_modes": {
+    "content": ["csr", "ssr", "ssg", "isr"],
+    "catalogue": ["csr", "ssr", "ssg", "isr"],
+    "interactive": ["csr", "ssr", "ssg", "isr"]
+  },
+  "constraints": [
+    "SSG is ineligible where freshness tolerance is shorter than the rebuild interval.",
+    "ISR-like modes are ineligible where fresh data is required on the first request after a source change.",
+    "Personal cart state is client-only in every mode; only shared product data is prerendered."
+  ]
+}

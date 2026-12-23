@@ -141,8 +141,13 @@ This section is updated when phase evidence changes. The table above records the
 | --- | --- | --- | --- |
 | 2026-12-23 | 00 — Initialize | Passed | Git initialized; all three supplied files in `data/` match recorded SHA-256. `references/source-inventory.md`; CHG-0002. Licensed files are ignored by Git. |
 | 2026-12-23 | 01 — Literature and novelty | Passed for targeted deadline search | `references/search-log.md`, `literature-matrix.csv`, and `bibliography.bib`; supplied base paper and two primary full texts read. Novelty claim is limited to those studies; CHG-0002. |
-| 2026-12-23 | 02 — Protocol freeze | Pilot protocol drafted; awaiting Git commit | `protocol/experiment-protocol.md` and `experiment.yaml` specify 144 candidate visits, outcomes, exclusions, and limits. Main matrix remains subject to Phase 12; CHG-0002. |
+| 2026-12-23 | 02 — Protocol freeze | Passed for pilot | Pilot v0.1 and YAML were committed in `59e6f0d` before browser outcome collection. Main matrix remains subject to Phase 12; CHG-0002. |
 | 2026-12-23 | 03 — Common data/API | Passed | `apps/api/` seeded 48 synthetic products with canonical SHA-256 `08e1b2755a6d47d99e2ae4fa346e606c8b4f2a56bb31cead0bd337bc95fad1fc`; four API tests pass, including observed delay and version mutation; CHG-0003. |
+| 2026-12-23 | 04 — Next.js modes | Passed | Production build, 12 initial HTML checks, SSR/SSG/ISR freshness sequence, and 12 browser interaction flows. `evidence/mode-verification.md`; CHG-0004. |
+| 2026-12-23 | 05 — Nuxt modes | Passed with cache-equivalence limit | Production node-server build, 12 initial HTML checks, local SWR stale/fresh sequence, and 12 browser flows. Nuxt SWR starts on first request; Next ISR is prebuilt. `evidence/mode-verification.md`; CHG-0005. |
+| 2026-12-23 | 06 — SvelteKit extension | Deferred conditional | Outside December 25 critical path under the priority rule; no implementation claimed. |
+| 2026-12-23 | 07 — Hybrid baselines | Passed as pre-outcome policy | `config/hybrid-policy.json` freezes four fixed candidates, manual page map, model eligibility, and constraints before performance observations; CHG-0006. |
+| 2026-12-23 | 08 — Equivalence audit | Passed for visible content and functionality; cache limit logged | `evidence/equivalence-audit.json` matches text/card counts in 12 pairs; CSS source hash equal; browser functional flows passed. Document byte sizes differ by framework; first ISR request is non-equivalent. CHG-0006. |
 
 ## 4. Study design to freeze in Phase 02
 

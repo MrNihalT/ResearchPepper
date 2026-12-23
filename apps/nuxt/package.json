@@ -1,0 +1,12 @@
+{
+  "name": "rendering-research-nuxt",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "start": "node .output/server/index.mjs"
+  },
+  "dependencies": { "nuxt": "4.7.1" },
+  "engines": { "node": "24.22.1" }
+}

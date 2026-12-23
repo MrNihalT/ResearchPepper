@@ -29,3 +29,33 @@ Impact: no prior experimental results.
 Limitations/known failures: test mutation is in-memory and loopback-only; no database or concurrent update protocol.
 Commit: uncommitted
 Next: production framework routes and parity checks.
+
+## 2026-12-23T12:38:00+05:30 — Phase 04 — Agent: Codex — Change ID: CHG-0004
+Goal: Implement and verify the four Next.js modes across three workloads.
+Changed: `apps/next/` production app and pinned lockfile; `tests/verify-next.mjs`.
+Reason: Phase 04 gate and protocol v0.1.
+Verification: `npm run build`, `node tests/verify-next.mjs`, and `npm run test:browser` each exit 0; 12 routes, stale/fresh sequence, and 12 browser flows pass. See `evidence/mode-verification.md`.
+Impact: no performance observations exist.
+Limitations/known failures: static interactive pages pre-render shared products while cart state remains client-only.
+Commit: uncommitted
+Next: compare Nuxt under documented local cache semantics.
+
+## 2026-12-23T12:38:00+05:30 — Phase 05 — Agent: Codex — Change ID: CHG-0005
+Goal: Implement and verify equivalent Nuxt routes where possible.
+Changed: `apps/nuxt/` production app and pinned lockfile; `tests/verify-nuxt.mjs`.
+Reason: Phase 05 gate; DEC-0003.
+Verification: `npm run build`, `node tests/verify-nuxt.mjs`, and the same `test:browser` flow against port 4500 exit 0. See `evidence/mode-verification.md`.
+Impact: cross-framework initial ISR/SWR first request must be excluded as non-equivalent.
+Limitations/known failures: node-server SWR, not CDN ISR; npm reported 10 dependency audit advisories, not yet triaged.
+Commit: uncommitted
+Next: freeze hybrid policies and audit parity.
+
+## 2026-12-23T12:38:00+05:30 — Phases 07–08 — Agent: Codex — Change ID: CHG-0006
+Goal: Freeze policy baselines and audit implementation parity before timing results.
+Changed: `config/hybrid-policy.json`, `apps/next/tests/equivalence.mjs`, `evidence/equivalence-audit.json`, `evidence/mode-verification.md`, reproducibility instructions.
+Reason: Phase 07–08 gates and protocol v0.1.
+Verification: equivalence script exits 0 with 12/12 visible-text and card-count matches, one API fixture hash, identical CSS source hash; browser interaction flows passed in both frameworks. Screenshots reviewed.
+Impact: future benchmark must distinguish Nuxt SWR cold state from Next ISR build state.
+Limitations/known failures: framework-generated document bytes differ; no full asset-budget equivalence claim; no calibrated performance data.
+Commit: uncommitted
+Next: machine-readable harness, environment manifest, and profile calibration.
