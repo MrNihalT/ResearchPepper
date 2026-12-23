@@ -239,3 +239,13 @@ Impact: another person can replay the full local study without an AI agent.
 Limitations/known failures: same agent performed replay/claim audit; independent human review remains necessary.
 Commit: pending main release commit
 Next: commit, hand off and await author/organizer review.
+
+## 2026-12-23T22:33:00+05:30 — Phase 22 handoff — Agent: Codex — Change ID: CHG-0025
+Goal: Record the released full-study package and exact remaining submission decisions.
+Changed: `HANDOFF.md`, `PROGRESS.md`.
+Reason: End-of-session handoff requirement and user's request to resume accurately after interruption.
+Verification: release commit `d9068a5` exists; main raw replay, four-page Word/PDF inspection and artifact hashes are recorded above.
+Impact: no experimental data or manuscript content changed.
+Limitations/known failures: author/supervisor scientific review, affiliation if required, abstract eligibility, upload route, cutoff time/timezone, complete template, and disclosure/anonymity rules remain unresolved; Phase 22 is not passed.
+Commit: this handoff commit
+Next: author and organizer review.
