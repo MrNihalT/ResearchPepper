@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "dataset": "UCI Online Retail 48-product deterministic snapshot",
+  "fixture_sha256": "ee4a6fa7e37fa1c036e99421da669573f10f96b4d23beec41b205d64b77a243b",
+  "frameworks": { "next": "http://127.0.0.1:4400", "nuxt": "http://127.0.0.1:4500" },
+  "modes": ["csr", "ssr", "ssg", "isr"],
+  "workloads": ["catalogue", "interactive"],
+  "networks": {
+    "fast": { "down_mbps_target": 10, "rtt_ms_target": 40 },
+    "slow": { "down_mbps_target": 1.6, "rtt_ms_target": 300 }
+  },
+  "cpu_slowdown": 1,
+  "repeats": 3,
+  "order_seed": 202612235,
+  "source_data_version": 1,
+  "isr_prewarm_reads": 2,
+  "viewport": { "width": 390, "height": 844 }
+}

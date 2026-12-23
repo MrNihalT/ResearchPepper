@@ -230,6 +230,16 @@ Limitations/known failures: the double-frame proxy reverses direction under CPU 
 Commit: pending.
 Next: real-data sensitivity and backend-delay extension, then revise paper and audit replay.
 
+## 2026-12-23T23:28:00+05:30 — Real-data protocol — Agent: Codex — Change ID: CHG-0031
+Goal: Test whether the local rendering findings change under real historical product descriptions/prices.
+Changed: official UCI source inventory, deterministic 48-product extraction script/fixture, alternate API fixture path and currency display, 96-visit real-data config and runner.
+Reason: The researcher authorized choosing a public dataset for the full local research.
+Verification: source ZIP SHA-256 `f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b`; 541,909 rows scanned, 3,802 valid distinct codes, 48 selected; canonical fixture SHA-256 `ee4a6fa7e37fa1c036e99421da669573f10f96b4d23beec41b205d64b77a243b`; five API functional tests pass with loopback permission; runner syntax and Git diff checks pass.
+Impact: new treatment is a separate post-main data-content sensitivity study; original synthetic raw and internal holdout remain unchanged.
+Limitations/known failures: historical UK transaction data, first 48 codes are a deterministic convenience sample, synthetic category labels, no live deployment or external model validation.
+Commit: pending pre-outcome commit.
+Next: commit protocol, rebuild both apps against separate source API, check parity, collect 96 visits.
+
 ## 2026-12-23T13:24:00+05:30 — Phases 13/17/18 — Agent: Codex — Change ID: CHG-0019
 Goal: Freeze the new main-study and model-validation design before outcome collection.
 Changed: `protocol/main-study.md`, `main-study.yaml`, `config/main-plan.json`, `model/main-policy.json`, new main harness/runner, `.gitignore`, and live phase status.

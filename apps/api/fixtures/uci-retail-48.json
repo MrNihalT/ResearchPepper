@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "source": "UCI Online Retail (Chen, 2015), CC BY 4.0, DOI:10.24432/C5BW33",
+  "source_url": "https://archive.ics.uci.edu/static/public/352/online+retail.zip",
+  "source_zip_sha256": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b",
+  "currency": "GBP",
+  "article": {
+    "id": "article-001",
+    "title": "A Guide to Thoughtful Spaces",
+    "paragraphs": [
+      "A room can change with a small adjustment to light, proportion, or texture.",
+      "This fixed article is shared across rendering modes so the content comparison is controlled.",
+      "Products in this catalogue are sampled from the historical UCI Online Retail transaction dataset."
+    ]
+  },
+  "products": [
+    {
+      "id": "p-001",
+      "source_stock_code": "10002",
+      "name": "INFLATABLE POLITICAL GLOBE",
+      "category": "lighting",
+      "price_cents": 85,
+      "description": "UCI Online Retail stock code 10002; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-002",
+      "source_stock_code": "10080",
+      "name": "GROOVY CACTUS INFLATABLE",
+      "category": "furniture",
+      "price_cents": 85,
+      "description": "UCI Online Retail stock code 10080; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-003",
+      "source_stock_code": "10120",
+      "name": "DOGGY RUBBER",
+      "category": "decor",
+      "price_cents": 21,
+      "description": "UCI Online Retail stock code 10120; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-004",
+      "source_stock_code": "10123C",
+      "name": "HEARTS WRAPPING TAPE",
+      "category": "lighting",
+      "price_cents": 65,
+      "description": "UCI Online Retail stock code 10123C; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-005",
+      "source_stock_code": "10124A",
+      "name": "SPOTS ON RED BOOKCOVER TAPE",
+      "category": "furniture",
+      "price_cents": 42,
+      "description": "UCI Online Retail stock code 10124A; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-006",
+      "source_stock_code": "10124G",
+      "name": "ARMY CAMO BOOKCOVER TAPE",
+      "category": "decor",
+      "price_cents": 42,
+      "description": "UCI Online Retail stock code 10124G; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-007",
+      "source_stock_code": "10125",
+      "name": "MINI FUNKY DESIGN TAPES",
+      "category": "lighting",
+      "price_cents": 85,
+      "description": "UCI Online Retail stock code 10125; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-008",
+      "source_stock_code": "10133",
+      "name": "COLOURING PENCILS BROWN TUBE",
+      "category": "furniture",
+      "price_cents": 85,
+      "description": "UCI Online Retail stock code 10133; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-009",
+      "source_stock_code": "10135",
+      "name": "COLOURING PENCILS BROWN TUBE",
+      "category": "decor",
+      "price_cents": 251,
+      "description": "UCI Online Retail stock code 10135; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-010",
+      "source_stock_code": "11001",
+      "name": "ASSTD DESIGN RACING CAR PEN",
+      "category": "lighting",
+      "price_cents": 336,
+      "description": "UCI Online Retail stock code 11001; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-011",
+      "source_stock_code": "15030",
+      "name": "FAN BLACK FRAME",
+      "category": "furniture",
+      "price_cents": 29,
+      "description": "UCI Online Retail stock code 15030; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-012",
+      "source_stock_code": "15034",
+      "name": "PAPER POCKET TRAVELING FAN",
+      "category": "decor",
+      "price_cents": 14,
+      "description": "UCI Online Retail stock code 15034; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-013",
+      "source_stock_code": "15036",
+      "name": "ASSORTED COLOURS SILK FAN",
+      "category": "lighting",
+      "price_cents": 75,
+      "description": "UCI Online Retail stock code 15036; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-014",
+      "source_stock_code": "15039",
+      "name": "SANDALWOOD FAN",
+      "category": "furniture",
+      "price_cents": 85,
+      "description": "UCI Online Retail stock code 15039; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-015",
+      "source_stock_code": "15044A",
+      "name": "PINK PAPER PARASOL",
+      "category": "decor",
+      "price_cents": 295,
+      "description": "UCI Online Retail stock code 15044A; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-016",
+      "source_stock_code": "15044B",
+      "name": "BLUE PAPER PARASOL",
+      "category": "lighting",
+      "price_cents": 295,
+      "description": "UCI Online Retail stock code 15044B; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-017",
+      "source_stock_code": "15044C",
+      "name": "PURPLE PAPER PARASOL",
+      "category": "furniture",
+      "price_cents": 591,
+      "description": "UCI Online Retail stock code 15044C; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-018",
+      "source_stock_code": "15044D",
+      "name": "RED PAPER PARASOL",
+      "category": "decor",
+      "price_cents": 591,
+      "description": "UCI Online Retail stock code 15044D; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-019",
+      "source_stock_code": "15056N",
+      "name": "EDWARDIAN PARASOL NATURAL",
+      "category": "lighting",
+      "price_cents": 595,
+      "description": "UCI Online Retail stock code 15056N; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-020",
+      "source_stock_code": "15056P",
+      "name": "EDWARDIAN PARASOL PINK",
+      "category": "furniture",
+      "price_cents": 460,
+      "description": "UCI Online Retail stock code 15056P; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-021",
+      "source_stock_code": "15058A",
+      "name": "BLUE POLKADOT GARDEN PARASOL",
+      "category": "decor",
+      "price_cents": 795,
+      "description": "UCI Online Retail stock code 15058A; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-022",
+      "source_stock_code": "15058B",
+      "name": "PINK POLKADOT GARDEN PARASOL",
+      "category": "lighting",
+      "price_cents": 795,
+      "description": "UCI Online Retail stock code 15058B; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-023",
+      "source_stock_code": "15058C",
+      "name": "ICE CREAM DESIGN GARDEN PARASOL",
+      "category": "furniture",
+      "price_cents": 795,
+      "description": "UCI Online Retail stock code 15058C; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-024",
+      "source_stock_code": "15060B",
+      "name": "FAIRY CAKE DESIGN UMBRELLA",
+      "category": "decor",
+      "price_cents": 375,
+      "description": "UCI Online Retail stock code 15060B; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-025",
+      "source_stock_code": "16008",
+      "name": "SMALL FOLDING SCISSOR(POINTED EDGE)",
+      "category": "lighting",
+      "price_cents": 25,
+      "description": "UCI Online Retail stock code 16008; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-026",
+      "source_stock_code": "16010",
+      "name": "FOLDING CAMPING SCISSOR W/KNIF & S",
+      "category": "furniture",
+      "price_cents": 12,
+      "description": "UCI Online Retail stock code 16010; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-027",
+      "source_stock_code": "16011",
+      "name": "ANIMAL STICKERS",
+      "category": "decor",
+      "price_cents": 21,
+      "description": "UCI Online Retail stock code 16011; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-028",
+      "source_stock_code": "16012",
+      "name": "FOOD/DRINK SPONGE STICKERS",
+      "category": "lighting",
+      "price_cents": 21,
+      "description": "UCI Online Retail stock code 16012; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-029",
+      "source_stock_code": "16014",
+      "name": "SMALL CHINESE STYLE SCISSOR",
+      "category": "furniture",
+      "price_cents": 42,
+      "description": "UCI Online Retail stock code 16014; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-030",
+      "source_stock_code": "16015",
+      "name": "MEDIUM CHINESE STYLE SCISSOR",
+      "category": "decor",
+      "price_cents": 50,
+      "description": "UCI Online Retail stock code 16015; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-031",
+      "source_stock_code": "16016",
+      "name": "LARGE CHINESE STYLE SCISSOR",
+      "category": "lighting",
+      "price_cents": 85,
+      "description": "UCI Online Retail stock code 16016; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-032",
+      "source_stock_code": "16020C",
+      "name": "CLEAR STATIONERY BOX SET",
+      "category": "furniture",
+      "price_cents": 85,
+      "description": "UCI Online Retail stock code 16020C; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-033",
+      "source_stock_code": "16033",
+      "name": "MINI HIGHLIGHTER PENS",
+      "category": "decor",
+      "price_cents": 12,
+      "description": "UCI Online Retail stock code 16033; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-034",
+      "source_stock_code": "16043",
+      "name": "POP ART PUSH DOWN RUBBER",
+      "category": "lighting",
+      "price_cents": 12,
+      "description": "UCI Online Retail stock code 16043; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-035",
+      "source_stock_code": "16045",
+      "name": "POPART WOODEN PENCILS ASST",
+      "category": "furniture",
+      "price_cents": 12,
+      "description": "UCI Online Retail stock code 16045; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-036",
+      "source_stock_code": "16046",
+      "name": "TEATIME PEN CASE & PENS",
+      "category": "decor",
+      "price_cents": 85,
+      "description": "UCI Online Retail stock code 16046; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-037",
+      "source_stock_code": "16048",
+      "name": "TEATIME ROUND PENCIL SHARPENER",
+      "category": "lighting",
+      "price_cents": 85,
+      "description": "UCI Online Retail stock code 16048; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-038",
+      "source_stock_code": "16049",
+      "name": "TEATIME GEL PENS ASST",
+      "category": "furniture",
+      "price_cents": 42,
+      "description": "UCI Online Retail stock code 16049; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-039",
+      "source_stock_code": "16052",
+      "name": "TEATIME PUSH DOWN RUBBER",
+      "category": "decor",
+      "price_cents": 84,
+      "description": "UCI Online Retail stock code 16052; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-040",
+      "source_stock_code": "16054",
+      "name": "POPART RECT PENCIL SHARPENER ASST",
+      "category": "lighting",
+      "price_cents": 42,
+      "description": "UCI Online Retail stock code 16054; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-041",
+      "source_stock_code": "16151A",
+      "name": "FLOWERS HANDBAG blue and orange",
+      "category": "furniture",
+      "price_cents": 125,
+      "description": "UCI Online Retail stock code 16151A; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-042",
+      "source_stock_code": "16156L",
+      "name": "WRAP, CAROUSEL",
+      "category": "decor",
+      "price_cents": 42,
+      "description": "UCI Online Retail stock code 16156L; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-043",
+      "source_stock_code": "16156S",
+      "name": "WRAP PINK FAIRY CAKES",
+      "category": "lighting",
+      "price_cents": 42,
+      "description": "UCI Online Retail stock code 16156S; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-044",
+      "source_stock_code": "16161G",
+      "name": "WRAP BAD HAIR DAY",
+      "category": "furniture",
+      "price_cents": 10,
+      "description": "UCI Online Retail stock code 16161G; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-045",
+      "source_stock_code": "16161M",
+      "name": "WRAP PINK FLOCK",
+      "category": "decor",
+      "price_cents": 42,
+      "description": "UCI Online Retail stock code 16161M; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-046",
+      "source_stock_code": "16161P",
+      "name": "WRAP ENGLISH ROSE",
+      "category": "lighting",
+      "price_cents": 42,
+      "description": "UCI Online Retail stock code 16161P; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-047",
+      "source_stock_code": "16161U",
+      "name": "WRAP SUKI AND FRIENDS",
+      "category": "furniture",
+      "price_cents": 42,
+      "description": "UCI Online Retail stock code 16161U; category label assigned for benchmark UI parity."
+    },
+    {
+      "id": "p-048",
+      "source_stock_code": "16162L",
+      "name": "THE KING GIFT BAG",
+      "category": "decor",
+      "price_cents": 65,
+      "description": "UCI Online Retail stock code 16162L; category label assigned for benchmark UI parity."
+    }
+  ]
+}

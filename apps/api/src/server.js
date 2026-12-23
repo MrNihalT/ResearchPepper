@@ -1,8 +1,11 @@
 import { createServer } from 'node:http';
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { generateFixture, fixtureHash } from './seed.js';
+import { generateFixture } from './seed.js';
 
-const fixture = generateFixture();
+const fixture = process.env.RESEARCH_FIXTURE_PATH ? JSON.parse(readFileSync(process.env.RESEARCH_FIXTURE_PATH, 'utf8')) : generateFixture();
+const fixtureHash = createHash('sha256').update(JSON.stringify(fixture)).digest('hex');
 
 export function makeHandler({ allowMutation = false } = {}) {
   let version = 1;
@@ -39,7 +42,7 @@ export function makeHandler({ allowMutation = false } = {}) {
         return send(res, 400, { error: 'invalid page or category' });
       }
       const filtered = category ? fixture.products.filter(item => item.category === category) : fixture.products;
-      return send(res, 200, { data_version: version, page, page_size: 12, total: filtered.length, products: filtered.slice((page - 1) * 12, page * 12) });
+      return send(res, 200, { data_version: version, currency: fixture.currency ?? 'INR', page, page_size: 12, total: filtered.length, products: filtered.slice((page - 1) * 12, page * 12) });
     }
     if (req.method === 'GET' && url.pathname === '/api/search') {
       const q = (url.searchParams.get('q') ?? '').trim().toLowerCase();

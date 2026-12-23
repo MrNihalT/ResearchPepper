@@ -1,0 +1,9 @@
+# Public real-data sensitivity source
+
+Source: D. Chen, **Online Retail**, UCI Machine Learning Repository (2015), DOI [10.24432/C5BW33](https://doi.org/10.24432/C5BW33). Official dataset page: <https://archive.ics.uci.edu/dataset/352/online+retail>. License: [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/), as stated on the UCI dataset page. Direct official ZIP: <https://archive.ics.uci.edu/static/public/352/online+retail.zip>.
+
+Downloaded 2026-12-23. ZIP SHA-256: `f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b`; it contains `Online Retail.xlsx` (23,715,344 bytes). The source describes 541,909 transactions from a UK retailer in 2010–2011; it is historical transaction data, not a current live shop. The original workbook is not committed; the 48-row product-only derived fixture and transformation code are committed.
+
+`scripts/uci_retail_snapshot.py` scanned all 541,909 rows and found 3,802 distinct codes passing its stated rules. It selected the first 48 lexicographically, from `10002` through `16162L`, retained first valid descriptions/prices, and excluded customer, invoice, date and quantity fields. The published derived fixture is `apps/api/fixtures/uci-retail-48.json`, canonical SHA-256 `ee4a6fa7e37fa1c036e99421da669573f10f96b4d23beec41b205d64b77a243b`; pretty JSON file SHA-256 `c281bd789602dcaba70babd641da30665fbc384e88e58af62fa147d2a6f79986`. Source prices are GBP; the UI shows `£`. The existing category buckets are assigned by row index to preserve interface behavior and **do not represent UCI product categories**. This is a data-content sensitivity test, not a representative sample of all UCI products or a real deployed site.
+
+To reproduce, download the official ZIP, verify its SHA-256, extract `Online Retail.xlsx`, and run the script with the workbook and output paths. The script requires `openpyxl` and writes no transaction/customer identifiers.
