@@ -1,0 +1,9 @@
+mode,workload,baseline_lcp_median_ms,delayed_lcp_median_ms,added_lcp_ms,baseline_ttfb_median_ms,delayed_ttfb_median_ms,added_ttfb_ms
+csr,catalogue,300,456,156,40,40,0
+csr,interactive,296,460,164,40,40,0
+ssr,catalogue,116,280,164,40,209.6,169.6
+ssr,interactive,108,280,172,40,208.9,168.9
+ssg,catalogue,116,116,0,40,40,0
+ssg,interactive,108,116,8,40,40,0
+isr,catalogue,108,108,0,40,40,0
+isr,interactive,108,120,12,40,40,0

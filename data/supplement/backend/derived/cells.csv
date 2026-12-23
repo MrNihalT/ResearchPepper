@@ -1,0 +1,17 @@
+condition,mode,workload,n,lcp_median_ms,ttfb_median_ms,lcp_min_ms,lcp_max_ms
+baseline,csr,catalogue,5,300,40,292,304
+baseline,csr,interactive,5,296,40,292,308
+baseline,isr,catalogue,5,108,40,104,124
+baseline,isr,interactive,5,108,40,104,124
+baseline,ssg,catalogue,5,116,40,108,120
+baseline,ssg,interactive,5,108,40,108,116
+baseline,ssr,catalogue,5,116,40,104,116
+baseline,ssr,interactive,5,108,40,104,116
+delay200,csr,catalogue,5,456,40,456,464
+delay200,csr,interactive,5,460,40,456,464
+delay200,isr,catalogue,5,108,40,104,124
+delay200,isr,interactive,5,120,40,104,124
+delay200,ssg,catalogue,5,116,40,104,120
+delay200,ssg,interactive,5,116,40,104,120
+delay200,ssr,catalogue,5,280,209.6,272,288
+delay200,ssr,interactive,5,280,208.9,280,288

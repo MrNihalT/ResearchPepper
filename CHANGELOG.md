@@ -260,6 +260,16 @@ Limitations/known failures: Next.js only, loopback proxy, separate builds, no pa
 Commit: pending pre-outcome commit.
 Next: commit protocol, build/start delayed instance, verify source paths and collect 80 visits.
 
+## 2026-12-23T23:42:00+05:30 — Phase 11 extension — Agent: Codex — Change ID: CHG-0034
+Goal: Verify browser-level effects of a controlled frontend-to-API delay across Next rendering modes.
+Changed: 80 raw JSON/traces, 16-cell and eight-delay derived tables, compressed archive, evidence note, and CODEX phase status.
+Reason: Completion of the focused backend-path study after protocol commit `aed8990`.
+Verification: 80/80 valid visits; expected fixture/version/product/cache and CSR API path; zero audit errors. Archive SHA-256 `c2e14935d548aa0ea8bf0321f23411afc7d21260fd7ae1f420e5323c20039fe2`; analysis script regenerates cell and delta tables.
+Impact: observed CSR/SSR LCP additions of 156–172 ms and SSR-only document TTFB addition about 169 ms support the local path explanation; SSG and warmed ISR show minimal change.
+Limitations/known failures: Next.js only, 200 ms loopback proxy, one host and five repeats/cell; no CDN or variable real backend.
+Commit: pending.
+Next: clean replay, manuscript update and final visual review.
+
 ## 2026-12-23T13:24:00+05:30 — Phases 13/17/18 — Agent: Codex — Change ID: CHG-0019
 Goal: Freeze the new main-study and model-validation design before outcome collection.
 Changed: `protocol/main-study.md`, `main-study.yaml`, `config/main-plan.json`, `model/main-policy.json`, new main harness/runner, `.gitignore`, and live phase status.
