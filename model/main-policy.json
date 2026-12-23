@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "status": "pre_main_outcome_frozen",
+  "objective": "lowest median LCP among freshness-eligible modes on training groups; no server cost claim",
+  "holdout_groups": ["content-slow-cpu6", "catalogue-slow-cpu6", "interactive-slow-cpu6"],
+  "eligible_modes": {
+    "content": ["csr", "ssr", "ssg", "isr"],
+    "catalogue": ["csr", "ssr", "isr"],
+    "interactive": ["csr", "ssr", "ssg", "isr"]
+  },
+  "freshness_assumptions": {
+    "content": "stable until rebuild",
+    "catalogue": "at most approximately five seconds stale acceptable; build-only SSG excluded",
+    "interactive": "shared product content may be prerendered; personal cart remains client-only in every mode"
+  },
+  "near_tie_ms": 20,
+  "tie_preference": {
+    "content": ["ssg", "isr", "ssr", "csr"],
+    "catalogue": ["isr", "ssr", "csr"],
+    "interactive": ["ssg", "isr", "ssr", "csr"]
+  },
+  "manual_baseline": {"content": "ssg", "catalogue": "isr", "interactive": "csr"},
+  "fixed_baselines": ["csr", "ssr", "isr"],
+  "validation_kind": "internal_holdout_whole_scenario_groups"
+}

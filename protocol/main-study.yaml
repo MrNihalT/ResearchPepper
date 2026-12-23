@@ -1,0 +1,14 @@
+schema_version: 1
+status: main_lab_study
+seed: 202612231
+frameworks: [next, nuxt]
+modes: [csr, ssr, ssg, isr]
+workloads: [content, catalogue, interactive]
+networks:
+  fast: {down_mbps_target: 10, rtt_ms_target: 40}
+  slow: {down_mbps_target: 1.6, rtt_ms_target: 300}
+cpu_slowdown: [1, 6]
+viewport: {width: 390, height: 844}
+repetitions: 5
+navigation: fresh_browser_context_warm_isr_page_cache
+main_experiment: true

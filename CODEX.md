@@ -163,6 +163,7 @@ This section is updated when phase evidence changes. The table above records the
 | 2026-12-23 | 20 — Manuscript | Pilot draft ready for author review | `paper/main.docx` and `paper/review.pdf` render as four A4 pages; two columns, margins/fonts, figures and citations checked visually. Authorship is Nihal T only; affiliation was not supplied. `paper/review-notes.md`; CHG-0014. |
 | 2026-12-23 | 21 — Research audit | Scripted replay passed; human audit open | 437 archived files checksum-verified; isolated replay matched four derived output hashes. Claim/source audit in `evidence/pilot-audit.md`; no independent person has reviewed it. CHG-0015. |
 | 2026-12-23 | 22 — Submission package | Pending organizer and author | Word/PDF and evidence prepared, but abstract eligibility, pilot-paper acceptance, upload route, cutoff time, complete template, author scientific approval remain unconfirmed. No submission attempted. |
+| 2026-12-23 | 13/17/18 — Full-paper main study | New plan frozen; collection pending | Researcher clarified they want a full empirical paper. `protocol/main-study.md`, `main-study.yaml`, `config/main-plan.json`, and `model/main-policy.json` predeclare 480 new visits and whole-scenario holdout before new outcomes. The pilot paper remains labeled pilot until new evidence supports revision; DEC-0007, CHG-0019. |
 
 ## 4. Study design to freeze in Phase 02
 

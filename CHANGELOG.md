@@ -179,3 +179,13 @@ Impact: no experimental data or manuscript content changed.
 Limitations/known failures: abstract eligibility, pilot acceptance, upload route, cutoff time/timezone, complete template, affiliation, and author approval remain unknown; Phase 22 is not passed.
 Commit: this handoff commit
 Next: author and organizer review.
+
+## 2026-12-23T13:24:00+05:30 — Phases 13/17/18 — Agent: Codex — Change ID: CHG-0019
+Goal: Freeze the new main-study and model-validation design before outcome collection.
+Changed: `protocol/main-study.md`, `main-study.yaml`, `config/main-plan.json`, `model/main-policy.json`, new main harness/runner, `.gitignore`, and live phase status.
+Reason: User clarified the intended deliverable is a full empirical paper; DEC-0007.
+Verification: Node syntax checks passed; generated 480 unique indexed planned visits; main config SHA-256 `47d11336d660de2da11f28ca1bc62c7d13b6a6e6ade9651acca559ccc5c5c415`; plan SHA-256 `5a3724ac882cef06cb0459189ff36532905e3d2c3bd891841595722abcaca62c`; local API and both production frontend ports responded with HTTP 200. No new main result has been collected.
+Impact: pilot manuscript will be revised only after main audit and holdout validation.
+Limitations/known failures: one host and browser emulation persist; server cost and field metrics unmeasured; prewarmed cache comparison does not establish cold-cache equivalence.
+Commit: pending protocol freeze commit
+Next: commit clean plan/harness, then collect main observations.

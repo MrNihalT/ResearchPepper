@@ -5,6 +5,7 @@ node_modules/
 coverage/
 data/raw/*
 !data/raw/.gitkeep
+data/main/raw/
 references/source/*
 !references/source/README.md
 data/*.pdf

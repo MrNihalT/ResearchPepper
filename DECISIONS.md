@@ -41,3 +41,11 @@ Evidence: `protocol/experiment-protocol.md` Phase 12 amendment; `config/pilot-pl
 Decision: Name Nihal T as sole manuscript author, as provided in chat, and omit affiliation because none was supplied. Prepare an editable four-page Word paper and PDF review render labeled as an exploratory pilot. Do not recast the 216-run pilot as the planned main experiment or claim an independently validated selection model.
 
 Reason: The researcher selected a pilot paper for review, confirmed the 25 December full-paper date, and supplied the sole author name. The measured three-repeat dataset and non-equivalent cache states do not support stronger claims. Final scientific approval, abstract eligibility, organizer formatting/submission instructions, and affiliation remain with the researcher/supervisor.
+
+## 2026-12-23T13:24:00+05:30 — DEC-0007 — Codex — main plan pending commit
+
+Decision: In response to the researcher's clarification that they want a full empirical paper, collect a new 480-visit main local dataset and evaluate a frozen page-mode selector on a whole-scenario holdout before revising the paper. Keep the 216-visit pilot separate. Compare CSR, SSR, SSG, and prewarmed ISR/Node SWR with cache mechanism disclosed. Reserve the three slow-network/nominal-CPU-6 scenario groups across both frameworks (120 visits) for internal validation. Use constrained LCP as the selector objective; do not claim server-cost or overall optimality. Do not claim submission readiness before author/organizer review.
+
+Reason: The existing four-page Word file is a full-length pilot report, not the completed study proposed in the supplied abstract. The user asked to submit a full paper. A new precommitted dataset and held-out evaluation are necessary for stronger empirical and selection claims. The pilot was already viewed, so the new design is pilot-informed rather than a wholly independent preregistration.
+
+Open: The user has only confirmed the date 25 December; upload route, cutoff time, complete template, eligibility, and affiliation remain unknown.

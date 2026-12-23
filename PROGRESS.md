@@ -1,7 +1,7 @@
 # Current research status
 
 Updated: 2026-12-23 (Asia/Kolkata)
-Active phase: 22 — author/organizer review of the pilot package; pending external information and owner approval
+Active phase: 13 — new main local experiment for the requested full paper; frozen plan pending collection
 
 Passed for the **exploratory local pilot**: 00–05, 07–08, calibrated/focused parts of 09–11, pilot part of 12, focused part of 14, exploratory part of 16, Word draft part of 20, and scripted replay part of 21. Conditional 06/15/19 are deferred. Phase 13 main experiment and Phase 18 held-out validation are not started. Phase 17 has an unvalidated rule proposal. The paper does not claim completion of those phases.
 
@@ -18,3 +18,5 @@ Known scientific limits: local one-host loopback emulation, synthetic pages, thr
 Next smallest task: Nihal T reviews `paper/main.docx` and `paper/review.pdf`, supplies affiliation and organizer instructions if available, and decides whether the organizer accepts this clearly labeled pilot. Any expanded main study needs a newly frozen protocol and data collection after this review.
 
 Latest verified release commit: `7983c98` (pilot evidence and manuscript); handoff entry `HND-0001` records the final artifacts and open Phase 22 decisions.
+
+Update after user clarification (2026-12-23): The user wants a full empirical paper, not only the pilot manuscript. `protocol/main-study.md` and `main-study.yaml` now predeclare 480 **new** visits (2 frameworks × 4 modes × 3 workloads × 2 networks × 2 CPU targets × 5 repetitions), with warm ISR/SWR page caches recorded separately from first-request behavior. The whole slow-network/nominal-CPU-6 scenario groups (120 visits) are reserved as internal holdout. `model/main-policy.json` freezes eligibility and near-tie rules; `config/main-plan.json` has plan SHA-256 `5a3724ac882cef06cb0459189ff36532905e3d2c3bd891841595722abcaca62c`. The main plan and harness must be committed before any new main outcome is collected. The existing Word paper remains a pilot until the main results and holdout are audited and incorporated.
