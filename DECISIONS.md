@@ -49,3 +49,11 @@ Decision: In response to the researcher's clarification that they want a full em
 Reason: The existing four-page Word file is a full-length pilot report, not the completed study proposed in the supplied abstract. The user asked to submit a full paper. A new precommitted dataset and held-out evaluation are necessary for stronger empirical and selection claims. The pilot was already viewed, so the new design is pilot-informed rather than a wholly independent preregistration.
 
 Open: The user has only confirmed the date 25 December; upload route, cutoff time, complete template, eligibility, and affiliation remain unknown.
+
+## 2026-12-23T22:31:00+05:30 — DEC-0008 — Codex — main analysis release pending
+
+Decision: Report the whole-scenario holdout as an internal validation with a negative superiority comparison. The constrained selector had 6 ms median regret and all six groups within the frozen 20 ms near-tie band, but fixed SSR had 0 ms median regret. Do not retune the 20 ms threshold, eligibility, tie order, or holdout groups after viewing these outcomes. Preserve the one invalid cache-contaminated attempt and its new-run-ID replacement. Use the full local-study paper as the current manuscript and retain the pilot as a historical artifact.
+
+Reason: The pre-outcome policy was frozen in `6ecb101`; the measured result does not support a claim that the selector is better than the strongest fixed baseline. One Nuxt SWR prewarm sequence served data version 2 after the API reset to 1, showing a real cache-state limitation. The main paper can report a complete controlled local study without implying field or overall optimality.
+
+Open: Author/supervisor scientific review and actual organizer full-paper instructions remain necessary before submission. The researcher has confirmed only 25 December 2026 as the date.

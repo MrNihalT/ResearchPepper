@@ -1,0 +1,17 @@
+framework,mode,network,n,lcp_median_ms,lcp_min_ms,lcp_max_ms
+next,csr,fast,30,350.0,288,424
+next,ssr,fast,30,128.0,104,152
+next,ssg,fast,30,126.0,104,152
+next,isr,fast,30,126.0,104,160
+next,csr,slow,30,1770.0,1712,1820
+next,ssr,slow,30,664.0,644,680
+next,ssg,slow,30,668.0,656,684
+next,isr,slow,30,668.0,660,680
+nuxt,csr,fast,30,372.0,328,412
+nuxt,ssr,fast,30,126.0,104,160
+nuxt,ssg,fast,30,128.0,108,160
+nuxt,isr,fast,30,130.0,104,160
+nuxt,csr,slow,30,2010.0,1976,2044
+nuxt,ssr,slow,30,670.0,656,680
+nuxt,ssg,slow,30,670.0,652,696
+nuxt,isr,slow,30,676.0,668,692

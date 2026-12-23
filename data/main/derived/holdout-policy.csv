@@ -1,0 +1,7 @@
+framework,workload,scenario_group,selected_mode,selected_lcp_ms,manual_mode,manual_lcp_ms,best_eligible_lcp_ms,regret_ms,gain_vs_manual_ms,within_20ms_of_best
+next,content,content-slow-cpu6,ssg,664,ssg,664,664,0,0,True
+next,catalogue,catalogue-slow-cpu6,isr,672,isr,672,668,4,0,True
+next,interactive,interactive-slow-cpu6,ssg,676,csr,1812,664,12,1136,True
+nuxt,content,content-slow-cpu6,ssg,672,ssg,672,664,8,0,True
+nuxt,catalogue,catalogue-slow-cpu6,isr,680,isr,680,676,4,0,True
+nuxt,interactive,interactive-slow-cpu6,ssg,680,csr,2028,672,8,1348,True

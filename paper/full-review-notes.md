@@ -1,0 +1,13 @@
+# Full local-study manuscript review — 2026-12-23
+
+`main.docx` is the **current editable full paper** and `review.pdf` is its visual review render. `build_full.py` generates the Word file from the audited main-study tables. The earlier pilot draft is preserved as `pilot.docx` / `pilot-review.pdf` and is not the proposed full-paper submission.
+
+The current Word file rendered as **four A4 pages**. All four final pages were visually inspected, including both figure/caption pairs, references, two-column flow, and lack of clipping. Structural checks found 1.25-inch margins on all sides, two body columns, Times New Roman 11-point normal text, a 14-point bold centered title, a 12-point centered sole author name, and two embedded figures. The source poster gives 4–6 pages and Word format; no complete organizer template is available. Word SHA-256: `b15ba69a0a642fff6593bf22c25f372dd93fe0372723bfcdffc94d1242e5a494`; PDF SHA-256: `04b2e1b2a662c5a52ed388f3ac115c4b5d3127791c3b8cf8f8a280b7b05f7875`.
+
+**Author:** Nihal T only, as provided by the researcher. Affiliation/contact details were not supplied and were not invented. Add them if required by the organizer.
+
+**Claim audit:** The 480 valid main visits, one retained invalid attempt, 96 cells, 120 matched blocks, network medians/effects, and 360/120 holdout split map to `data/main/derived/` and `evidence/main-audit.md`. The selection model result is reported honestly: median regret 6 ms; fixed SSR 0 ms; no selector-superiority claim. The one version-change and 24 interaction-proxy trials are separately labeled as focused pilot evidence. References [1]–[3] match the supplied/publisher/author primary texts; [4]–[5] are official framework documentation. `reproducibility/replay_main.py` checksums all raw archive members and reproduces ten derived outputs in a clean temporary tree. The same agent performed this replay and manuscript audit; human scientific review remains necessary.
+
+**AI contribution:** Codex implemented the benchmark and analysis scripts, collected the experiments, drafted the Word paper and figures, and ran scripted/visual checks. Nihal T owns scientific claims, citations, authorship, and submission. Apply any venue AI-use disclosure rule when instructions become available.
+
+**Before submission:** Confirm abstract/full-paper eligibility, upload route, cutoff time/timezone, complete template, affiliation if required, anonymity/ethics/disclosure rules, and author/supervisor approval. The researcher has confirmed the date **25 December 2026** only. No email, payment, registration, or submission has been sent.

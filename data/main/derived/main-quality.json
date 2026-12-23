@@ -1,0 +1,144 @@
+{
+  "kind": "main_local_study_quality",
+  "plan_sha256": "5a3724ac882cef06cb0459189ff36532905e3d2c3bd891841595722abcaca62c",
+  "planned": 480,
+  "attempts": 481,
+  "found": 480,
+  "valid": 480,
+  "invalid_attempts": [
+    {
+      "run_id": "2026-12-23T08-09-46-856Z-b4aee1e9",
+      "plan_index": 320,
+      "failure": "Error: unexpected page data version 2"
+    }
+  ],
+  "missing": [],
+  "duplicates": [],
+  "errors": [],
+  "git_commits": [
+    "6ecb101ff4abbd5ec56e6308220afdc8d6e0b154"
+  ],
+  "browser_versions": [
+    "159.0.8154.113"
+  ],
+  "fixture_hashes": [
+    "08e1b2755a6d47d99e2ae4fa346e606c8b4f2a56bb31cead0bd337bc95fad1fc"
+  ],
+  "total_trial_duration_seconds": 1102.88,
+  "median_trial_duration_seconds": 1.78,
+  "lcp_element_tags": [
+    {
+      "framework": "next",
+      "mode": "csr",
+      "tag": "H2",
+      "n": 20
+    },
+    {
+      "framework": "next",
+      "mode": "csr",
+      "tag": "P",
+      "n": 40
+    },
+    {
+      "framework": "next",
+      "mode": "isr",
+      "tag": "H2",
+      "n": 20
+    },
+    {
+      "framework": "next",
+      "mode": "isr",
+      "tag": "P",
+      "n": 40
+    },
+    {
+      "framework": "next",
+      "mode": "ssg",
+      "tag": "H2",
+      "n": 20
+    },
+    {
+      "framework": "next",
+      "mode": "ssg",
+      "tag": "P",
+      "n": 40
+    },
+    {
+      "framework": "next",
+      "mode": "ssr",
+      "tag": "H2",
+      "n": 20
+    },
+    {
+      "framework": "next",
+      "mode": "ssr",
+      "tag": "P",
+      "n": 40
+    },
+    {
+      "framework": "nuxt",
+      "mode": "csr",
+      "tag": "H2",
+      "n": 20
+    },
+    {
+      "framework": "nuxt",
+      "mode": "csr",
+      "tag": "P",
+      "n": 40
+    },
+    {
+      "framework": "nuxt",
+      "mode": "isr",
+      "tag": "H2",
+      "n": 20
+    },
+    {
+      "framework": "nuxt",
+      "mode": "isr",
+      "tag": "P",
+      "n": 40
+    },
+    {
+      "framework": "nuxt",
+      "mode": "ssg",
+      "tag": "H2",
+      "n": 20
+    },
+    {
+      "framework": "nuxt",
+      "mode": "ssg",
+      "tag": "P",
+      "n": 40
+    },
+    {
+      "framework": "nuxt",
+      "mode": "ssr",
+      "tag": "H2",
+      "n": 20
+    },
+    {
+      "framework": "nuxt",
+      "mode": "ssr",
+      "tag": "P",
+      "n": 40
+    }
+  ],
+  "isr_prewarm_final_headers": [
+    {
+      "framework": "next",
+      "next_cache": "HIT",
+      "n": 57
+    },
+    {
+      "framework": "next",
+      "next_cache": "STALE",
+      "n": 3
+    },
+    {
+      "framework": "nuxt",
+      "next_cache": null,
+      "n": 60
+    }
+  ]
+}

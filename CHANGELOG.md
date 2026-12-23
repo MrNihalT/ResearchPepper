@@ -189,3 +189,53 @@ Impact: pilot manuscript will be revised only after main audit and holdout valid
 Limitations/known failures: one host and browser emulation persist; server cost and field metrics unmeasured; prewarmed cache comparison does not establish cold-cache equivalence.
 Commit: pending protocol freeze commit
 Next: commit clean plan/harness, then collect main observations.
+
+## 2026-12-23T22:31:00+05:30 — Phase 13 — Agent: Codex — Change ID: CHG-0020
+Goal: Collect the frozen four-mode main local study separately from the pilot.
+Changed: append-only `data/main/raw/` records and traces; `reproducibility/main-raw.tar.gz`, `main-raw-manifest.json`, `main-environment.json`.
+Reason: User requested a full empirical paper; protocol/main-policy committed as `6ecb101` before new outcomes.
+Verification: 481 attempts yielded 480 valid unique planned indices, zero missing or duplicate valid rows; one invalid Nuxt SWR attempt at plan index 320 displayed stale data version 2 and was retained before a fresh-run-ID replacement. One commit/browser/fixture hash; 481 traces. Sum of trial durations 1102.88 s; median 1.78 s.
+Impact: the main study is independent of the earlier 216 pilot observations but remains pilot-informed and local.
+Limitations/known failures: one host, browser emulation, prewarm did not guarantee equivalent cache state.
+Commit: pending main release commit
+Next: analyze and replay the main dataset.
+
+## 2026-12-23T22:31:00+05:30 — Phase 16 — Agent: Codex — Change ID: CHG-0021
+Goal: Produce auditable main tables, effects, intervals and figures.
+Changed: `analysis/main.py`, `main_plot.py`, `data/main/derived/`, `figures/main-lcp-*.png`, `evidence/main-audit.md`.
+Reason: Phase 16 gate on the predeclared 480-row main matrix.
+Verification: 96 mode cells (n=5), 120 matched four-mode blocks, 12 stratified fixed-scenario bootstrap comparisons; all SSR/SSG/cache−CSR paired differences negative in each framework/network row. LCP element tags recorded (content H2; catalogue/interactive P); chronological quartile cell-centered median residuals all 0 ms. Archive/replay matches all ten derived files.
+Impact: paper uses within-framework descriptive LCP differences; no p-values or population/field generalization.
+Limitations/known failures: intervals conditional on fixed local scenarios; no server cost, concurrent load or CDN evidence.
+Commit: pending main release commit
+Next: evaluate frozen policy on held-out groups.
+
+## 2026-12-23T22:31:00+05:30 — Phases 17–18 — Agent: Codex — Change ID: CHG-0022
+Goal: Train a transparent constrained page selector and evaluate it on whole held-out scenarios.
+Changed: `model/main-policy.json` was frozen pre-outcome; `data/main/derived/selector-training.json`, `holdout-policy.csv`, and `holdout-summary.json` now report results.
+Reason: RQ3 and DEC-0007/0008.
+Verification: 360 training visits, 120 held-out visits across six framework × workload groups; median selector regret 6 ms, 6/6 groups within 20 ms of best eligible, fixed SSR median regret 0 ms, fixed ISR/SWR 4 ms, fixed CSR 1244 ms. Manual-minus-selector median 0 ms; interactive group differences 1136/1348 ms favor selector versus manual CSR. Whole scenario groups excluded from training.
+Impact: no selector-superiority claim; the negative fixed-SSR comparison is reported.
+Limitations/known failures: internal same-host holdout, LCP-only objective, no server-resource utility or external validation.
+Commit: pending main release commit
+Next: revise manuscript with the actual result.
+
+## 2026-12-23T22:31:00+05:30 — Phase 20 — Agent: Codex — Change ID: CHG-0023
+Goal: Replace the historical pilot proposal with a full local-study Word manuscript for author review.
+Changed: `paper/build_full.py`, current `paper/main.docx` and `review.pdf`; preserved `paper/pilot.docx` and `pilot-review.pdf`; `paper/full-review-notes.md`; root/reproduction README.
+Reason: User explicitly wants a full paper rather than only the pilot.
+Verification: bundled Python/LibreOffice rendered current Word to four A4 pages; all final pages visually checked, two figures/captions and references readable, two-column body and 1.25-inch margins verified structurally. Word SHA-256 `b15ba69a0a642fff6593bf22c25f372dd93fe0372723bfcdffc94d1242e5a494`; PDF SHA-256 `04b2e1b2a662c5a52ed388f3ac115c4b5d3127791c3b8cf8f8a280b7b05f7875`.
+Impact: manuscript now contains 480 valid main visits and internal holdout, accurately reports one invalid attempt and lack of selector superiority.
+Limitations/known failures: no author affiliation supplied; organizer template/eligibility/route/cutoff unconfirmed; human scientific review pending.
+Commit: pending main release commit
+Next: replay, claim audit and author review.
+
+## 2026-12-23T22:31:00+05:30 — Phase 21 — Agent: Codex — Change ID: CHG-0024
+Goal: Release an independently runnable raw-to-paper evidence path.
+Changed: `reproducibility/package_main.py`, `replay_main.py`, `make_main_environment.py`, main archive/manifest/environment, derived data dictionary and `evidence/main-audit.md`.
+Reason: Phase 21 reproducibility gate.
+Verification: 964 raw files checksum-verified; deterministic archive SHA-256 `aad590b2da93c5d70f96fe1da939c822c5f5c3b5b2ec8f3c14e323e5a1ade87d`; isolated temporary replay matched all ten derived files. Python compilation and Git diff checks pass. Full-paper numerical claims map to the derived tables; source citations map to supplied/primary texts and official framework docs.
+Impact: another person can replay the full local study without an AI agent.
+Limitations/known failures: same agent performed replay/claim audit; independent human review remains necessary.
+Commit: pending main release commit
+Next: commit, hand off and await author/organizer review.

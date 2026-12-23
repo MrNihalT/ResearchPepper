@@ -1,0 +1,222 @@
+{
+  "plan_sha256": "5a3724ac882cef06cb0459189ff36532905e3d2c3bd891841595722abcaca62c",
+  "policy_sha256": "a9e37febb8a3ad58a54291baaea04b3349f76fac2e5d6be8f4c8fc4dbf2b9b93",
+  "train_n": 360,
+  "test_n": 120,
+  "training_scores": {
+    "next/content/fast": {
+      "csr": {
+        "n": 10,
+        "median_lcp_ms": 338.0
+      },
+      "ssr": {
+        "n": 10,
+        "median_lcp_ms": 126.0
+      },
+      "ssg": {
+        "n": 10,
+        "median_lcp_ms": 124.0
+      },
+      "isr": {
+        "n": 10,
+        "median_lcp_ms": 124.0
+      }
+    },
+    "next/content/slow": {
+      "csr": {
+        "n": 5,
+        "median_lcp_ms": 1716
+      },
+      "ssr": {
+        "n": 5,
+        "median_lcp_ms": 656
+      },
+      "ssg": {
+        "n": 5,
+        "median_lcp_ms": 660
+      },
+      "isr": {
+        "n": 5,
+        "median_lcp_ms": 664
+      }
+    },
+    "next/catalogue/fast": {
+      "csr": {
+        "n": 10,
+        "median_lcp_ms": 348.0
+      },
+      "ssr": {
+        "n": 10,
+        "median_lcp_ms": 130.0
+      },
+      "isr": {
+        "n": 10,
+        "median_lcp_ms": 130.0
+      }
+    },
+    "next/catalogue/slow": {
+      "csr": {
+        "n": 5,
+        "median_lcp_ms": 1740
+      },
+      "ssr": {
+        "n": 5,
+        "median_lcp_ms": 664
+      },
+      "isr": {
+        "n": 5,
+        "median_lcp_ms": 668
+      }
+    },
+    "next/interactive/fast": {
+      "csr": {
+        "n": 10,
+        "median_lcp_ms": 362.0
+      },
+      "ssr": {
+        "n": 10,
+        "median_lcp_ms": 134.0
+      },
+      "ssg": {
+        "n": 10,
+        "median_lcp_ms": 134.0
+      },
+      "isr": {
+        "n": 10,
+        "median_lcp_ms": 136.0
+      }
+    },
+    "next/interactive/slow": {
+      "csr": {
+        "n": 5,
+        "median_lcp_ms": 1748
+      },
+      "ssr": {
+        "n": 5,
+        "median_lcp_ms": 664
+      },
+      "ssg": {
+        "n": 5,
+        "median_lcp_ms": 676
+      },
+      "isr": {
+        "n": 5,
+        "median_lcp_ms": 668
+      }
+    },
+    "nuxt/content/fast": {
+      "csr": {
+        "n": 10,
+        "median_lcp_ms": 364.0
+      },
+      "ssr": {
+        "n": 10,
+        "median_lcp_ms": 122.0
+      },
+      "ssg": {
+        "n": 10,
+        "median_lcp_ms": 128.0
+      },
+      "isr": {
+        "n": 10,
+        "median_lcp_ms": 128.0
+      }
+    },
+    "nuxt/content/slow": {
+      "csr": {
+        "n": 5,
+        "median_lcp_ms": 1976
+      },
+      "ssr": {
+        "n": 5,
+        "median_lcp_ms": 664
+      },
+      "ssg": {
+        "n": 5,
+        "median_lcp_ms": 664
+      },
+      "isr": {
+        "n": 5,
+        "median_lcp_ms": 668
+      }
+    },
+    "nuxt/catalogue/fast": {
+      "csr": {
+        "n": 10,
+        "median_lcp_ms": 376.0
+      },
+      "ssr": {
+        "n": 10,
+        "median_lcp_ms": 132.0
+      },
+      "isr": {
+        "n": 10,
+        "median_lcp_ms": 132.0
+      }
+    },
+    "nuxt/catalogue/slow": {
+      "csr": {
+        "n": 5,
+        "median_lcp_ms": 1996
+      },
+      "ssr": {
+        "n": 5,
+        "median_lcp_ms": 668
+      },
+      "isr": {
+        "n": 5,
+        "median_lcp_ms": 676
+      }
+    },
+    "nuxt/interactive/fast": {
+      "csr": {
+        "n": 10,
+        "median_lcp_ms": 384.0
+      },
+      "ssr": {
+        "n": 10,
+        "median_lcp_ms": 136.0
+      },
+      "ssg": {
+        "n": 10,
+        "median_lcp_ms": 134.0
+      },
+      "isr": {
+        "n": 10,
+        "median_lcp_ms": 136.0
+      }
+    },
+    "nuxt/interactive/slow": {
+      "csr": {
+        "n": 5,
+        "median_lcp_ms": 2012
+      },
+      "ssr": {
+        "n": 5,
+        "median_lcp_ms": 676
+      },
+      "ssg": {
+        "n": 5,
+        "median_lcp_ms": 672
+      },
+      "isr": {
+        "n": 5,
+        "median_lcp_ms": 680
+      }
+    }
+  },
+  "selections": {
+    "next/content/fast": "ssg",
+    "next/content/slow": "ssg",
+    "next/catalogue/fast": "isr",
+    "next/catalogue/slow": "isr",
+    "next/interactive/fast": "ssg",
+    "next/interactive/slow": "ssg",
+    "nuxt/content/fast": "ssg",
+    "nuxt/content/slow": "ssg",
+    "nuxt/catalogue/fast": "isr",
+    "nuxt/catalogue/slow": "isr",
+    "nuxt/interactive/fast": "ssg",
+    "nuxt/interactive/slow": "ssg"
+  }
+}

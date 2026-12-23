@@ -14,6 +14,7 @@ data/*.jpg
 *.log
 tmp/
 paper/rendered/
+paper/rendered-full/
 paper/contact-sheet.png
 __pycache__/
 *.pyc

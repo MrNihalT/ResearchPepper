@@ -1,0 +1,7 @@
+# ICETCSIT 2027 submission-instruction check — 2026-12-23
+
+The researcher-supplied poster (`data/PHOTO-2026-12-22-23-07-54.jpg`, hash in `source-inventory.md`) gives **25 December 2026** as the full-paper date and preliminary Word formatting: A4, 1.25-inch margins, Times New Roman, single spacing, 14-point centered bold title, 12-point centered author, 11-point body, two columns, 4–6 pages, maximum two authors. The researcher separately confirmed only the **date** in chat.
+
+On 2026-12-23, searches for `site:stxavierscollegecalicut.edu.in ICETCSIT 2027 full paper submission`, `"ICETCSIT 2027" "full paper" submission`, and the conference's expanded title did not return an official conference page, complete template, upload route, cutoff time/timezone, or eligibility/acceptance record. The [college website](https://www.stxavierscollegecalicut.edu.in/) confirms the organizer's identity, but absence of a search result is **not** proof that no instructions exist. The poster's abstract/registration instructions do not clearly identify the full-paper route. No organizer email or form submission was sent.
+
+Before any submission, the researcher must obtain the organizer's current full-paper route, cutoff time/timezone, complete template, abstract/full-paper eligibility decision, anonymity and AI-use rules, and any required affiliation/contact details. Do not use another conference's similarly named portal.

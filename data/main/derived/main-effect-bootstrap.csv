@@ -1,0 +1,13 @@
+framework,network,comparison,paired_blocks,median_difference_ms,bootstrap_2_5_ms,bootstrap_97_5_ms,resamples,interpretation
+next,fast,ssr,30,-228.0,-228.0,-218.0,5000,fixed_scenario_descriptive_not_population_CI
+next,fast,ssg,30,-224.0,-228.0,-216.0,5000,fixed_scenario_descriptive_not_population_CI
+next,fast,isr,30,-218.0,-222.0,-214.0,5000,fixed_scenario_descriptive_not_population_CI
+next,slow,ssr,30,-1106.0,-1106.0,-1102.0,5000,fixed_scenario_descriptive_not_population_CI
+next,slow,ssg,30,-1100.0,-1102.0,-1096.0,5000,fixed_scenario_descriptive_not_population_CI
+next,slow,isr,30,-1104.0,-1108.0,-1098.0,5000,fixed_scenario_descriptive_not_population_CI
+nuxt,fast,ssr,30,-242.0,-244.0,-240.0,5000,fixed_scenario_descriptive_not_population_CI
+nuxt,fast,ssg,30,-244.0,-244.0,-242.0,5000,fixed_scenario_descriptive_not_population_CI
+nuxt,fast,isr,30,-238.0,-242.0,-236.0,5000,fixed_scenario_descriptive_not_population_CI
+nuxt,slow,ssr,30,-1340.0,-1344.0,-1336.0,5000,fixed_scenario_descriptive_not_population_CI
+nuxt,slow,ssg,30,-1334.0,-1342.0,-1332.0,5000,fixed_scenario_descriptive_not_population_CI
+nuxt,slow,isr,30,-1330.0,-1334.0,-1328.0,5000,fixed_scenario_descriptive_not_population_CI

@@ -1,0 +1,13 @@
+framework,network,comparison,paired_blocks,median_difference_ms,negative_count,zero_count,positive_count
+next,fast,ssr,30,-228.0,30,0,0
+next,fast,ssg,30,-224.0,30,0,0
+next,fast,isr,30,-218.0,30,0,0
+next,slow,ssr,30,-1106.0,30,0,0
+next,slow,ssg,30,-1100.0,30,0,0
+next,slow,isr,30,-1104.0,30,0,0
+nuxt,fast,ssr,30,-242.0,30,0,0
+nuxt,fast,ssg,30,-244.0,30,0,0
+nuxt,fast,isr,30,-238.0,30,0,0
+nuxt,slow,ssr,30,-1340.0,30,0,0
+nuxt,slow,ssg,30,-1334.0,30,0,0
+nuxt,slow,isr,30,-1330.0,30,0,0

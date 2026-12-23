@@ -1,0 +1,29 @@
+{
+  "chronological_quartiles": [
+    {
+      "quartile": 1,
+      "n": 120,
+      "median_cell_centered_lcp_ms": 0.0,
+      "mean_cell_centered_lcp_ms": -0.13
+    },
+    {
+      "quartile": 2,
+      "n": 120,
+      "median_cell_centered_lcp_ms": 0.0,
+      "mean_cell_centered_lcp_ms": 0.23
+    },
+    {
+      "quartile": 3,
+      "n": 120,
+      "median_cell_centered_lcp_ms": 0.0,
+      "mean_cell_centered_lcp_ms": -0.07
+    },
+    {
+      "quartile": 4,
+      "n": 120,
+      "median_cell_centered_lcp_ms": 0.0,
+      "mean_cell_centered_lcp_ms": -0.13
+    }
+  ],
+  "interpretation": "coarse cell-centered drift check, not a temporal-dependence model"
+}
