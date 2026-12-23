@@ -6,6 +6,7 @@ coverage/
 data/raw/*
 !data/raw/.gitkeep
 data/main/raw/
+data/supplement/*/raw/
 references/source/*
 !references/source/README.md
 data/*.pdf

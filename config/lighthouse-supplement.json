@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "instrument": "Lighthouse 13.9.1 CLI navigation, performance category",
+  "method": "simulate",
+  "form_factor": "mobile",
+  "screen": { "width": 390, "height": 844, "deviceScaleFactor": 2 },
+  "frameworks": { "next": "http://127.0.0.1:4400", "nuxt": "http://127.0.0.1:4500" },
+  "modes": ["csr", "ssr", "ssg", "isr"],
+  "workloads": ["content", "catalogue", "interactive"],
+  "repeats": 3,
+  "isr_prewarm_reads": 2,
+  "source_data_version": 1,
+  "chrome": "Google Chrome installed on host"
+}

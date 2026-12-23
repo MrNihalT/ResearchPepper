@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "tool": "k6 v2.4.0",
+  "frameworks": { "next": { "url": "http://127.0.0.1:4400", "port": 4400 }, "nuxt": { "url": "http://127.0.0.1:4500", "port": 4500 } },
+  "modes": ["csr", "ssr", "ssg", "isr"],
+  "virtual_users": [1, 5, 20],
+  "warmup_seconds": 5,
+  "measurement_seconds": 30,
+  "repeats": 1,
+  "request_mix": { "content": 40, "catalogue": 40, "interactive": 20 },
+  "isr_prewarm_reads": 2,
+  "source_data_version": 1
+}

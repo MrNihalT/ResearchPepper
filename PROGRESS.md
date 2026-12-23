@@ -1,7 +1,9 @@
 # Current research status
 
 Updated: 2026-12-23 (Asia/Kolkata)
-Active phase: 22 — full-paper author/organizer review and submission instructions pending
+Active phase: supplementary Phase 09/14/15 and real-data sensitivity, followed by paper revision; Phase 22 organizer instructions remain pending
+
+The researcher has requested completion of the full local research before the full-paper submission. The supplementary plan is `protocol/full-research-completion.md`; it was written after the existing main outcome and is kept separate. Local-only validation is the chosen scope. The researcher reports that the abstract was accepted and chose “Independent Researcher” as the sole-author affiliation. The acceptance notice, complete template, upload route and cutoff time have not been supplied. A public UCI Online Retail snapshot is being prepared for a bounded real-data sensitivity check.
 
 The researcher clarified that they want a **full empirical paper**. The current `paper/main.docx` and `paper/review.pdf` report a new 480-visit main local study and 120-visit whole-scenario internal holdout. The earlier pilot is preserved separately as `paper/pilot.docx` and `paper/pilot-review.pdf`. `CODEX.md` has dated phase-by-phase gate updates. No manuscript has been submitted.
 

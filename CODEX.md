@@ -171,6 +171,7 @@ This section is updated when phase evidence changes. The table above records the
 | 2026-12-23 | 20 — Manuscript | Full local-study draft ready for author review | `paper/main.docx` and `paper/review.pdf` are four A4 pages with two-column body and both figures; all pages inspected. The older pilot is preserved as `paper/pilot.docx`. Nihal T sole author, affiliation unknown; CHG-0023. |
 | 2026-12-23 | 21 — Research audit | Scripted replay passed; human audit open | 964 raw files checksum-verified; isolated replay matched ten derived outputs. Source/claim audit in `evidence/main-audit.md`; independent human scientific review still required. CHG-0024. |
 | 2026-12-23 | 22 — Submission package | Prepared for author/organizer check, not submitted | Full Word/PDF and evidence exist. Abstract eligibility, upload route, cutoff time/timezone, complete template, affiliation, and author approval remain unconfirmed. Poster gives 25 December date only. |
+| 2026-12-23 | 02 — Supplementary protocol | Passed as a post-main plan | `protocol/full-research-completion.md` defines additional Lighthouse, interaction, concurrent-load, backend-delay and real-data sensitivity tests before their outcomes. The original 480-visit dataset and held-out result remain frozen. Nihal T specifies local-only validation, author affiliation “Independent Researcher,” and reports abstract acceptance; organizer notice/route/template/cutoff remain unverified. CHG-0025. |
 
 ## 4. Study design to freeze in Phase 02
 

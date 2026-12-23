@@ -1,5 +1,15 @@
 # Append-only change log
 
+## 2026-12-23T22:50:00+05:30 — Phase 02 supplement — Agent: Codex — Change ID: CHG-0025
+Goal: Freeze a concrete completion plan for the researcher's full local study request.
+Changed: `protocol/full-research-completion.md`; pinned Lighthouse package and lockfile; updated phase/status record.
+Reason: The user asked to finish the research, including measurements in milliseconds, and supplied local-only/data/affiliation decisions.
+Verification: Existing 480-visit plan and raw archive are unchanged; Lighthouse version pinned at 13.9.1; UCI Online Retail is an official CC BY 4.0 source. Supplementary outcomes have not been collected yet.
+Impact: Supplementary studies are post-main exploratory evidence and cannot be retroactively called the original blind holdout.
+Limitations/known failures: organizer acceptance notice, template, upload route and cutoff time are not supplied; independent human scientific review remains open.
+Commit: pending.
+Next: finish benchmark scripts, commit the frozen supplementary protocol, then collect raw observations.
+
 ## 2026-12-23T12:21:00+05:30 — Phase 00 — Agent: Codex — Change ID: CHG-0001
 Goal: Establish the repository and expose source-document blockers.
 Changed: initialized Git; added entry-point, inventory, status, decision, and private-source handling files.

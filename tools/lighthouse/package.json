@@ -1,0 +1,9 @@
+{
+  "name": "rendering-research-lighthouse",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Pinned supplementary Lighthouse navigation instrument",
+  "dependencies": {
+    "lighthouse": "13.9.1"
+  }
+}
