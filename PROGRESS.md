@@ -16,3 +16,5 @@ Open external decisions: confirm abstract acceptance/eligibility for a pilot pap
 Known scientific limits: local one-host loopback emulation, synthetic pages, three repetitions per cell, nominal 6× CPU producing about a 3× calibration-loop slowdown, no field or concurrent-load evidence, Nuxt SWR and Next ISR first-request difference, no held-out selection policy evaluation. The Phase 09 Lighthouse and Phase 13 main-run gates remain open. The derived bootstrap intervals are exploratory fixed-scenario descriptions.
 
 Next smallest task: Nihal T reviews `paper/main.docx` and `paper/review.pdf`, supplies affiliation and organizer instructions if available, and decides whether the organizer accepts this clearly labeled pilot. Any expanded main study needs a newly frozen protocol and data collection after this review.
+
+Latest verified release commit: `7983c98` (pilot evidence and manuscript); handoff entry `HND-0001` records the final artifacts and open Phase 22 decisions.

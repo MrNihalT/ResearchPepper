@@ -169,3 +169,13 @@ Impact: no observation, numerical result, or manuscript claim changed.
 Limitations/known failures: independent human review remains open.
 Commit: pending release commit
 Next: freeze release commit.
+
+## 2026-12-23T13:22:00+05:30 — Phase 22 handoff — Agent: Codex — Change ID: CHG-0018
+Goal: Record the released pilot and exact remaining submission decisions.
+Changed: `HANDOFF.md`, `PROGRESS.md`.
+Reason: End-of-session handoff rule in `CODEX.md`/`CLAUDE.md`.
+Verification: release commit `7983c98` exists; final archive replay and four-page paper inspection recorded above.
+Impact: no experimental data or manuscript content changed.
+Limitations/known failures: abstract eligibility, pilot acceptance, upload route, cutoff time/timezone, complete template, affiliation, and author approval remain unknown; Phase 22 is not passed.
+Commit: this handoff commit
+Next: author and organizer review.
