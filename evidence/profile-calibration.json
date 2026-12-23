@@ -1,0 +1,151 @@
+{
+  "kind": "browser_profile_calibration_not_rendering_result",
+  "generated_at": "2026-12-23T07:12:57.842Z",
+  "git_commit": "cc655df57ad776d0c7134c866caec0ab0549eca2",
+  "config_sha256": "dd04fd03aec7e2968ce4cff97f9071783badf3c1dfbec6a534ffe49ea276ecff",
+  "browser_version": "159.0.8154.113",
+  "method": "Chrome CDP Network.emulateNetworkConditions and Emulation.setCPUThrottlingRate; four fetches per profile; loopback test payload 1 byte vs 262144 bytes",
+  "checks": {
+    "slow_payload_slower_than_fast": true,
+    "cpu6_loop_slower_than_cpu1": true,
+    "slow_tiny_slower_than_fast": true
+  },
+  "results": [
+    {
+      "network": "fast",
+      "cpu_slowdown": 1,
+      "target": {
+        "down_mbps_target": 10,
+        "rtt_ms_target": 40
+      },
+      "samples": [
+        {
+          "tiny_ms": 44.100000001490116,
+          "large_ms": 256.5,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 48,
+          "large_ms": 258,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 47.79999999701977,
+          "large_ms": 258.1000000014901,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 48,
+          "large_ms": 257.8999999985099,
+          "body_bytes": 262144
+        }
+      ],
+      "cpu_loop_ms": 36.70000000298023,
+      "cpu_checksum": 169321471546.30444,
+      "median_tiny_ms": 47.899999998509884,
+      "median_large_ms": 257.94999999925494
+    },
+    {
+      "network": "fast",
+      "cpu_slowdown": 6,
+      "target": {
+        "down_mbps_target": 10,
+        "rtt_ms_target": 40
+      },
+      "samples": [
+        {
+          "tiny_ms": 46.100000001490116,
+          "large_ms": 253,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 45.399999998509884,
+          "large_ms": 256.3999999985099,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 45.5,
+          "large_ms": 253.39999999850988,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 46.900000005960464,
+          "large_ms": 255.5,
+          "body_bytes": 262144
+        }
+      ],
+      "cpu_loop_ms": 121.89999999850988,
+      "cpu_checksum": 169321471546.30444,
+      "median_tiny_ms": 45.80000000074506,
+      "median_large_ms": 254.44999999925494
+    },
+    {
+      "network": "slow",
+      "cpu_slowdown": 1,
+      "target": {
+        "down_mbps_target": 1.6,
+        "rtt_ms_target": 300
+      },
+      "samples": [
+        {
+          "tiny_ms": 308.30000000447035,
+          "large_ms": 1614.2999999970198,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 305.79999999701977,
+          "large_ms": 1613.2000000029802,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 306,
+          "large_ms": 1615.1999999955297,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 305.1000000014901,
+          "large_ms": 1621.7999999970198,
+          "body_bytes": 262144
+        }
+      ],
+      "cpu_loop_ms": 37.600000001490116,
+      "cpu_checksum": 169321471546.30444,
+      "median_tiny_ms": 305.8999999985099,
+      "median_large_ms": 1614.7499999962747
+    },
+    {
+      "network": "slow",
+      "cpu_slowdown": 6,
+      "target": {
+        "down_mbps_target": 1.6,
+        "rtt_ms_target": 300
+      },
+      "samples": [
+        {
+          "tiny_ms": 307.59999999403954,
+          "large_ms": 1613,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 306.20000000298023,
+          "large_ms": 1614.5,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 306.79999999701977,
+          "large_ms": 1612.6000000014901,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 305.8999999985099,
+          "large_ms": 1615.5,
+          "body_bytes": 262144
+        }
+      ],
+      "cpu_loop_ms": 119.5,
+      "cpu_checksum": 169321471546.30444,
+      "median_tiny_ms": 306.5,
+      "median_large_ms": 1613.75
+    }
+  ]
+}

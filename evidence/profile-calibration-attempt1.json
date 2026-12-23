@@ -1,0 +1,151 @@
+{
+  "kind": "browser_profile_calibration_not_rendering_result",
+  "generated_at": "2026-12-23T07:12:15.825Z",
+  "git_commit": "cc655df57ad776d0c7134c866caec0ab0549eca2",
+  "config_sha256": "dd04fd03aec7e2968ce4cff97f9071783badf3c1dfbec6a534ffe49ea276ecff",
+  "browser_version": "159.0.8154.113",
+  "method": "Chrome CDP Network.emulateNetworkConditions and Emulation.setCPUThrottlingRate; four fetches per profile; loopback test payload 1 byte vs 262144 bytes",
+  "checks": {
+    "slow_payload_slower_than_fast": true,
+    "cpu6_loop_slower_than_cpu1": false,
+    "slow_tiny_slower_than_fast": true
+  },
+  "results": [
+    {
+      "network": "fast",
+      "cpu_slowdown": 1,
+      "target": {
+        "down_mbps_target": 10,
+        "rtt_ms_target": 40
+      },
+      "samples": [
+        {
+          "tiny_ms": 42,
+          "large_ms": 255.40000000596046,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 44.899999998509884,
+          "large_ms": 256.29999999701977,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 48,
+          "large_ms": 256.6000000014901,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 45.100000001490116,
+          "large_ms": 257.29999999701977,
+          "body_bytes": 262144
+        }
+      ],
+      "cpu_loop_ms": 16.5,
+      "cpu_checksum": 5354414025.8713,
+      "median_tiny_ms": 45,
+      "median_large_ms": 256.44999999925494
+    },
+    {
+      "network": "fast",
+      "cpu_slowdown": 6,
+      "target": {
+        "down_mbps_target": 10,
+        "rtt_ms_target": 40
+      },
+      "samples": [
+        {
+          "tiny_ms": 44,
+          "large_ms": 257.5,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 48.20000000298023,
+          "large_ms": 252.89999999850988,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 46.80000000447035,
+          "large_ms": 253.5,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 46.29999999701977,
+          "large_ms": 254.5,
+          "body_bytes": 262144
+        }
+      ],
+      "cpu_loop_ms": 15.299999997019768,
+      "cpu_checksum": 5354414025.8713,
+      "median_tiny_ms": 46.55000000074506,
+      "median_large_ms": 254
+    },
+    {
+      "network": "slow",
+      "cpu_slowdown": 1,
+      "target": {
+        "down_mbps_target": 1.6,
+        "rtt_ms_target": 300
+      },
+      "samples": [
+        {
+          "tiny_ms": 307.79999999701977,
+          "large_ms": 1613.7000000029802,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 306.5,
+          "large_ms": 1615,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 313,
+          "large_ms": 1614,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 313.80000000447035,
+          "large_ms": 1619.5,
+          "body_bytes": 262144
+        }
+      ],
+      "cpu_loop_ms": 6.100000001490116,
+      "cpu_checksum": 5354414025.8713,
+      "median_tiny_ms": 310.3999999985099,
+      "median_large_ms": 1614.5
+    },
+    {
+      "network": "slow",
+      "cpu_slowdown": 6,
+      "target": {
+        "down_mbps_target": 1.6,
+        "rtt_ms_target": 300
+      },
+      "samples": [
+        {
+          "tiny_ms": 316.30000000447035,
+          "large_ms": 1611.8999999985099,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 305.29999999701977,
+          "large_ms": 1614.7999999970198,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 306.1000000014901,
+          "large_ms": 1613.6000000014901,
+          "body_bytes": 262144
+        },
+        {
+          "tiny_ms": 305.6000000014901,
+          "large_ms": 1614.5,
+          "body_bytes": 262144
+        }
+      ],
+      "cpu_loop_ms": 14.5,
+      "cpu_checksum": 5354414025.8713,
+      "median_tiny_ms": 305.8500000014901,
+      "median_large_ms": 1614.050000000745
+    }
+  ]
+}

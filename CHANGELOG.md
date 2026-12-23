@@ -59,3 +59,43 @@ Impact: future benchmark must distinguish Nuxt SWR cold state from Next ISR buil
 Limitations/known failures: framework-generated document bytes differ; no full asset-budget equivalence claim; no calibrated performance data.
 Commit: uncommitted
 Next: machine-readable harness, environment manifest, and profile calibration.
+
+## 2026-12-23T12:47:00+05:30 — Phase 09 — Agent: Codex — Change ID: CHG-0007
+Goal: Produce a machine-readable browser trial with trace and validity metadata.
+Changed: `apps/next/benchmarks/run.mjs`, YAML parser lockfile, `benchmarks/README.md`, raw directory marker.
+Reason: Phase 09 pilot gate.
+Verification: `npm run pilot:smoke` exit 0; raw JSON, manifest row, and 35 KB Playwright trace created with run ID `2026-12-23T07-10-28-254Z-e1f67826`; checksums in `evidence/smoke-run.md`.
+Impact: smoke run is excluded from the later frozen plan; no comparative result.
+Limitations/known failures: Lighthouse config, interaction timing, server resource capture, and cache-state capture remain outside this pilot harness.
+Commit: uncommitted
+Next: calibrate profiles before comparing modes.
+
+## 2026-12-23T12:47:00+05:30 — Phase 10 — Agent: Codex — Change ID: CHG-0008
+Goal: Verify browser network and CPU target separation.
+Changed: deterministic API calibration payload; `apps/next/benchmarks/calibrate.mjs`; calibration evidence.
+Reason: Phase 10 gate.
+Verification: API five tests pass; first calibration exited 1 because short CPU loop did not separate reliably and is preserved in `evidence/profile-calibration-attempt1.json`. Longer-loop calibration exited 0; fast/slow median 256 KiB fetch about 258/1615 ms at CPU 1×; CPU loop about 37/122 ms under nominal 1×/6×. See `evidence/profile-calibration.json`.
+Impact: do not describe nominal CPU 6× as an empirically exact sixfold device slowdown.
+Limitations/known failures: loopback/CDP profile emulation, not real devices or internet paths.
+Commit: uncommitted
+Next: isolate frontend-to-backend delay.
+
+## 2026-12-23T12:47:00+05:30 — Phase 11 — Agent: Codex — Change ID: CHG-0009
+Goal: Separate browser and server-to-API delay paths and define cache states.
+Changed: `benchmarks/backend-proxy.mjs`, `benchmarks/cache-states.md`, `benchmarks/check-backend-path.mjs`, path evidence.
+Reason: Phase 11 gate.
+Verification: five paired requests; 200 ms delay proxy added median 209 ms to SSR response headers and about 1 ms to CSR document response; `evidence/backend-path.json`. Previous production tests verified SSG staleness and Next ISR/Nuxt SWR stale-fresh sequences.
+Impact: server-to-API delay is a focused path test, not merged with browser network condition.
+Limitations/known failures: delay proxy is not packet-level emulation; CDN absent.
+Commit: uncommitted
+Next: freeze an honestly scoped pilot matrix.
+
+## 2026-12-23T12:47:00+05:30 — Phase 12 — Agent: Codex — Change ID: CHG-0010
+Goal: Freeze randomized exploratory visit order before comparative browser observations.
+Changed: protocol pilot amendment, YAML framework/mode scope, deterministic 216-row `config/pilot-plan.json`, plan runner.
+Reason: DEC-0004/0005 and Phase 08 cache-equivalence finding.
+Verification: plan generator exits 0; 216 rows; config SHA-256 `ca12ac0e2ea323aa65451f04ed2df477333c9ecb4388c39ac550f9d12253b0aa`; plan SHA-256 `0312e6a6c029ff73fcbaf3adb3f8d9fdde4b4b272889b91e3d8e630b575f67ef`.
+Impact: this is a pilot revision, not a main-study protocol lock; no outcome patterns used to select cells.
+Limitations/known failures: plan not yet executed; runtime, failure rate, and variance unknown.
+Commit: uncommitted
+Next: commit plan, stop extra proxy/server instances, run pilot from clean tree.

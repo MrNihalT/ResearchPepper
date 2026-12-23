@@ -59,3 +59,11 @@ test('delay control is bounded and version mutation is explicit', async () => {
   assert.match(after.article.title, /revision 2/);
   await fetch(`${base}/test/reset`, { method: 'POST' });
 });
+
+test('calibration payload is bounded and byte-stable', async () => {
+  const response = await fetch(`${base}/api/calibration?bytes=262144`);
+  assert.equal(response.status, 200);
+  assert.equal((await response.arrayBuffer()).byteLength, 262144);
+  assert.equal(response.headers.get('timing-allow-origin'), '*');
+  assert.equal((await fetch(`${base}/api/calibration?bytes=524289`)).status, 400);
+});

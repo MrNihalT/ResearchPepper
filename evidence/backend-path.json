@@ -1,0 +1,50 @@
+{
+  "kind": "backend_path_calibration_not_rendering_result",
+  "generated_at": "2026-12-23T07:14:31.342Z",
+  "git_commit": "cc655df57ad776d0c7134c866caec0ab0549eca2",
+  "method": "Two Next.js production instances from one build; baseline API at :4300, delayed API through 200 ms loopback proxy at :4600; Node fetch time to document response headers; five paired samples.",
+  "proxy_direct_ms": 240.62816700000002,
+  "median_ssr_added_ms": 208.725957,
+  "median_csr_document_added_ms": 0.5465420000001586,
+  "checks": {
+    "ssr_frontend_to_backend_delay_observed": true,
+    "csr_document_not_backend_delayed": true
+  },
+  "samples": [
+    {
+      "index": 0,
+      "ssr_baseline_ms": 3.673084000000017,
+      "ssr_delayed_ms": 212.399041,
+      "csr_baseline_ms": 4.512875000000008,
+      "csr_delayed_ms": 6.339124999999967
+    },
+    {
+      "index": 1,
+      "ssr_baseline_ms": 5.117624999999975,
+      "ssr_delayed_ms": 214.53279199999997,
+      "csr_baseline_ms": 4.453374999999937,
+      "csr_delayed_ms": 4.999917000000096
+    },
+    {
+      "index": 2,
+      "ssr_baseline_ms": 5.765457999999967,
+      "ssr_delayed_ms": 213.85179199999993,
+      "csr_baseline_ms": 5.185083000000077,
+      "csr_delayed_ms": 4.597416000000067
+    },
+    {
+      "index": 3,
+      "ssr_baseline_ms": 5.0161249999998745,
+      "ssr_delayed_ms": 216.62062500000002,
+      "csr_baseline_ms": 4.911833999999999,
+      "csr_delayed_ms": 5.648416999999881
+    },
+    {
+      "index": 4,
+      "ssr_baseline_ms": 5.120792000000165,
+      "ssr_delayed_ms": 213.282291,
+      "csr_baseline_ms": 5.033541000000014,
+      "csr_delayed_ms": 4.723334000000023
+    }
+  ]
+}

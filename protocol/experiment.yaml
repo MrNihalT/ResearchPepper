@@ -1,8 +1,10 @@
 schema_version: 1
 status: pilot_only
 seed: 20261223
-frameworks: [next]
+frameworks: [next, nuxt]
 modes: [csr, ssr, ssg, isr]
+navigation_pilot_modes: [csr, ssr, ssg]
+focused_cache_modes: [isr]
 workloads: [content, catalogue, interactive]
 networks:
   fast: {down_mbps_target: 10, rtt_ms_target: 40}

@@ -14,12 +14,20 @@ export function makeHandler({ allowMutation = false } = {}) {
     }
     if (requestedDelay) await new Promise(resolve => setTimeout(resolve, requestedDelay));
     res.setHeader('Access-Control-Allow-Origin', '*');
+    res.setHeader('Timing-Allow-Origin', '*');
     res.setHeader('Cache-Control', 'no-store');
     res.setHeader('X-Fixture-SHA256', fixtureHash);
     res.setHeader('X-Data-Version', String(version));
 
     if (req.method === 'GET' && url.pathname === '/health') {
       return send(res, 200, { ok: true, schema_version: fixture.schema_version, fixture_sha256: fixtureHash, data_version: version });
+    }
+    if (req.method === 'GET' && url.pathname === '/api/calibration') {
+      const bytes = Number(url.searchParams.get('bytes') ?? 1);
+      if (!Number.isInteger(bytes) || bytes < 1 || bytes > 524288) return send(res, 400, { error: 'bytes must be an integer from 1 to 524288' });
+      const payload = Buffer.alloc(bytes, 0x61);
+      res.writeHead(200, { 'Content-Type': 'application/octet-stream', 'Content-Length': String(bytes) });
+      return res.end(payload);
     }
     if (req.method === 'GET' && url.pathname === '/api/article') {
       return send(res, 200, { data_version: version, article: { ...fixture.article, title: version === 1 ? fixture.article.title : `${fixture.article.title} (revision ${version})` } });

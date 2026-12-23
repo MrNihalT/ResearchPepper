@@ -148,6 +148,10 @@ This section is updated when phase evidence changes. The table above records the
 | 2026-12-23 | 06 — SvelteKit extension | Deferred conditional | Outside December 25 critical path under the priority rule; no implementation claimed. |
 | 2026-12-23 | 07 — Hybrid baselines | Passed as pre-outcome policy | `config/hybrid-policy.json` freezes four fixed candidates, manual page map, model eligibility, and constraints before performance observations; CHG-0006. |
 | 2026-12-23 | 08 — Equivalence audit | Passed for visible content and functionality; cache limit logged | `evidence/equivalence-audit.json` matches text/card counts in 12 pairs; CSS source hash equal; browser functional flows passed. Document byte sizes differ by framework; first ISR request is non-equivalent. CHG-0006. |
+| 2026-12-23 | 09 — Benchmark harness | Passed for pilot browser navigation; Lighthouse absent | A Chrome smoke run wrote raw JSON, append-only manifest, trace, validity flag, environment and config hash. `evidence/smoke-run.md`; CHG-0007. Lighthouse navigation config remains a full-roadmap gap. |
+| 2026-12-23 | 10 — Client network and device | Passed for target separation | `evidence/profile-calibration.json` shows fast/slow network and nominal 1×/6× CPU settings separated empirically. Actual CPU loop ratio was about 3×, not 6×. Failed short-loop attempt retained; CHG-0008. |
+| 2026-12-23 | 11 — Backend path and cache | Passed for local focused paths | A 200 ms delay proxy added median 209 ms to SSR document response and about 1 ms to CSR document response; `evidence/backend-path.json`. Cache states defined in `benchmarks/cache-states.md`; CDN absent; CHG-0009. |
+| 2026-12-23 | 12 — Pilot and protocol lock | In progress | Pilot-only amendment excludes non-equivalent ISR/SWR first visits from balanced navigation; 216 randomized visits frozen in `config/pilot-plan.json` hash `0312e6a6c029ff73fcbaf3adb3f8d9fdde4b4b272889b91e3d8e630b575f67ef`. Runtime/failure analysis pending; CHG-0010. |
 
 ## 4. Study design to freeze in Phase 02
 

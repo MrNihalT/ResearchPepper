@@ -23,3 +23,15 @@ Decision: Label Nuxt's local `swr: 5` route as regeneration-like caching in the 
 Reason: Nuxt 4 rendering documentation describes Node-server SWR caching and distinguishes CDN ISR; production response and freshness tests confirm local stale-while-revalidate behavior. Next.js production build lists its ISR routes as prerendered.
 
 Source: https://nuxt.com/docs/4.x/guide/concepts/rendering and https://nextjs.org/docs/app/guides/incremental-static-regeneration; `evidence/mode-verification.md`.
+
+## 2026-12-23T12:47:00+05:30 — DEC-0004 — Codex — uncommitted
+
+Decision: Prepare an honestly labeled pilot/work-in-progress paper for the researcher to review if full two-framework validation cannot be completed reliably before the 25 December deadline. The researcher explicitly selected this option in chat. This does not establish abstract acceptance, a submission route, cutoff time, or organizer permission for pilot papers.
+
+## 2026-12-23T12:47:00+05:30 — DEC-0005 — Codex — uncommitted
+
+Decision: Freeze a 216-visit exploratory navigation pilot over Next.js and Nuxt CSR/SSR/SSG, all three workloads, two calibrated network targets, two CPU targets, and three repetitions. Study Next ISR and Nuxt SWR as separate cache/freshness mechanisms. No confirmatory or held-out model superiority claim will be made from the pilot alone.
+
+Reason: Phase 08 revealed non-equivalent first-request ISR/SWR states; Phase 10 measured enough profile separation for an exploratory pilot, but the nominal 6× CPU setting produced only about a 3× loop slowdown. A three-repeat matrix is inadequate for strong precise effects. This is a pilot scope reduction from Source A and requires researcher/supervisor review before submission.
+
+Evidence: `protocol/experiment-protocol.md` Phase 12 amendment; `config/pilot-plan.json` SHA-256 `0312e6a6c029ff73fcbaf3adb3f8d9fdde4b4b272889b91e3d8e630b575f67ef`.
