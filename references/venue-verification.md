@@ -1,0 +1,7 @@
+# ICETCSIT 2027 venue instruction check — 2026-12-23
+
+The researcher-supplied poster under ignored `data/` names the **International Conference on Emerging Trends in Computer Science and Information Technology (ICETCSIT 2027)** at **St. Xavier's Arts and Science College, Calicut**, with a 25 December 2026 full-paper date. Its hash and partial formatting instructions are recorded in `references/source-inventory.md` and `CODEX.md`. The researcher reports their abstract was accepted, but the acceptance notice has not been supplied.
+
+Targeted web searches on 2026-12-23 for the exact acronym, full title, college name and date did not find an organizer-hosted upload page, cutoff time, or complete template for this exact event. Results for **ICETCS 2027** at B.M.S. College of Engineering, Bengaluru (<https://icetcs.bmsce.in/>) are a **different conference**, with different dates and requirements. Its template, anonymity and submission link must not be used for ICETCSIT. The [St. Xavier's Arts and Science College site](https://www.stxavierscollegecalicut.edu.in/) confirms the organizer institution but did not supply a verified exact event page in this search.
+
+Before submission, obtain the original acceptance message or organizer page showing the full-paper upload route, cutoff time/timezone, final Word template and any AI-use/anonymity rules. Do not infer these from an unrelated conference or the poster's date alone. No organizer was contacted or submission attempted.

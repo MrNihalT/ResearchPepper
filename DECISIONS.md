@@ -57,3 +57,11 @@ Decision: Report the whole-scenario holdout as an internal validation with a neg
 Reason: The pre-outcome policy was frozen in `6ecb101`; the measured result does not support a claim that the selector is better than the strongest fixed baseline. One Nuxt SWR prewarm sequence served data version 2 after the API reset to 1, showing a real cache-state limitation. The main paper can report a complete controlled local study without implying field or overall optimality.
 
 Open: Author/supervisor scientific review and actual organizer full-paper instructions remain necessary before submission. The researcher has confirmed only 25 December 2026 as the date.
+
+## 2026-12-23T23:47:00+05:30 — DEC-0009 — Codex — final local package pending commit
+
+Decision: Treat the full research deliverable as a complete **local controlled empirical package** with post-main supplementary instruments and a five-page Word paper. The researcher chose local-only validation, selected “Independent Researcher” as affiliation, reported abstract acceptance, and authorized a public dataset choice. Use a deterministic UCI Online Retail product snapshot only as content sensitivity, not a new blind policy holdout. Keep Phase 06 SvelteKit and Phase 19 viewer conditional and outside the two-framework paper. Report the negative selector-superiority result and the click-proxy timing artifact. Preserve every raw archive and defect attempt.
+
+Reason: The 25 December full-paper target favors a coherent two-framework empirical paper with measured milliseconds and transparent limits. Adding a third framework or viewer would not repair the lack of external hosts or independent human review. The exact ICETCSIT upload route, cutoff, complete template and acceptance notice are still unavailable; an unrelated ICETCS website must not be used.
+
+Owner action: Nihal T/supervisor reviews scientific claims and citations, provides original organizer instructions or acceptance notice, and authorizes submission if satisfied. No submission, registration or payment is implied.

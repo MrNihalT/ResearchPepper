@@ -270,6 +270,16 @@ Limitations/known failures: Next.js only, 200 ms loopback proxy, one host and fi
 Commit: pending.
 Next: clean replay, manuscript update and final visual review.
 
+## 2026-12-23T23:49:00+05:30 — Phases 16, 18, 20–22 — Agent: Codex — Change ID: CHG-0035
+Goal: Release the complete local empirical paper with traceable supplemental results and an honest submission gate.
+Changed: `paper/build_full.py`, current five-page `paper/main.docx` and `paper/review.pdf`, preserved earlier main-only version, `paper/full-review-notes.md`, `reproducibility/replay_supplements.py`, status/README files and venue verification note.
+Reason: The researcher asked to complete the full local research and full paper with millisecond testing, while specifying local-only validation and Independent Researcher affiliation.
+Verification: bundled Python built Word from audited main/supplement tables; bundled LibreOffice rendered five A4 pages; every page image was visually inspected. Structural checks confirmed two-column body, 1.25-inch margins, author/affiliation and A4. Word SHA-256 `bcc602baed29c9b5180e27b1119339e93cd7938f5f9266f03e2ac905dec54212`; PDF SHA-256 `416c1ee8de2da3ae323f4a5e0675ffbb38949c5237d9529defde0036c506aa61`. `replay_main.py` verified 964 raw files and ten derived outputs; `replay_supplements.py` verified five raw archives and reproduced twelve derived outputs in a clean temporary tree.
+Impact: current paper includes the 480-visit main study, 120-visit internal holdout and five separately labeled post-main checks; selector superiority is still not claimed. Phase 20 passes for author review, Phase 21 scripted replay passes with human review open, Phase 22 submission remains open.
+Limitations/known failures: no external host/field validation by researcher choice; same agent performed audit; exact ICETCSIT upload route, cutoff, complete template and acceptance notice unavailable. A similarly named ICETCS venue is unrelated.
+Commit: pending release commit.
+Next: commit handoff and obtain author scientific approval/actual organizer instructions before any submission.
+
 ## 2026-12-23T13:24:00+05:30 — Phases 13/17/18 — Agent: Codex — Change ID: CHG-0019
 Goal: Freeze the new main-study and model-validation design before outcome collection.
 Changed: `protocol/main-study.md`, `main-study.yaml`, `config/main-plan.json`, `model/main-policy.json`, new main harness/runner, `.gitignore`, and live phase status.
@@ -339,3 +349,13 @@ Impact: no experimental data or manuscript content changed.
 Limitations/known failures: author/supervisor scientific review, affiliation if required, abstract eligibility, upload route, cutoff time/timezone, complete template, and disclosure/anonymity rules remain unresolved; Phase 22 is not passed.
 Commit: this handoff commit
 Next: author and organizer review.
+
+## 2026-12-25T10:43:00+05:30 — Phases 20–22 — Agent: Antigravity — Change ID: CHG-0036
+Goal: Finish the interrupted Codex CHG-0035 wrap-up, independently verify all archives and manuscript claims, fix figure label clipping, and commit a clean release.
+Changed: `analysis/main_plot.py` (`right=.99` → `.93`), regenerated `figures/main-lcp-fast-column.png` and `figures/main-lcp-slow-column.png`, updated matching-dimension media in `paper/main.docx`, re-rendered `paper/review.pdf`, updated `paper/full-review-notes.md`, `PROGRESS.md`, `CODEX.md`, and appended `HND-0003` to `HANDOFF.md`.
+Reason: Codex hit its usage limit with CHG-0035 uncommitted and without `HND-0003`. Visual inspection of `paper/review.pdf` page 3 revealed right-edge clipping of the `R` in `Warm ISR/SWR` in both figures.
+Verification: `python3 reproducibility/replay_main.py` (964 raw files, 10/10 derived match), `python3 reproducibility/replay_supplements.py` (5/5 archive hashes, 12/12 derived match), and `python3 reproducibility/replay.py` (437 pilot raw files, 4/4 derived match) all exited 0. `python3 -m py_compile` passed. All hardcoded claims checked against derived JSON/CSV and `evidence/profile-calibration.json`. DOCX structural check confirmed A4, 1.25-inch margins, Times New Roman 11 pt single spacing, 14 pt bold centered title, 12 pt centered author, 2 columns. LibreOffice rendered 5 A4 pages; all 5 visually inspected, confirming unclipped `Warm ISR/SWR` in Figs. 1 and 2. Updated hashes: `paper/main.docx` `a9a328cf949a83891471ad76b3fdf2e5a9797f8e30e7798800f9c818d1bca383`; `paper/review.pdf` `4b0bc93a57c6c5fec1cae6aeaf7bd7cce663a56b167bdba0944b03c1f1c737aa`; `main-lcp-fast-column.png` `e7d2476c47104bbc6c5903375ca628b6435962e10e042c50ece35acb34408597`; `main-lcp-slow-column.png` `c9537a6324c7c91123bf63aac20e97462fb67c68fd588fb0e6d6b051dbedecdc`.
+Impact: Fixes a visible figure-label defect without altering any benchmark observation, derived table, statistical value, or scientific claim.
+Limitations/known failures: `python-docx` is only in a cached Python 3.12 uv wheel while host Python is 3.15, so DOCX images were replaced directly in-zip at identical `(927, 1592)` PNG dimensions without XML changes. Independent human scientific review, acceptance notice, exact ICETCSIT upload route, cutoff time/timezone, complete template, and submission remain open (Phase 22).
+Commit: this release commit.
+Next: Nihal T reviews `paper/review.pdf` / `paper/main.docx`, confirms organizer instructions for today's Dec 25 deadline, and submits if satisfied.

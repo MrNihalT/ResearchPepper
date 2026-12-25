@@ -26,7 +26,7 @@ for network, ceiling in [('fast',550),('slow',2300)]:
  axes[-1].set_xticks(range(4),['CSR','SSR','SSG','Warm\nISR/SWR'])
  fig.supylabel('LCP (ms)',x=.01,fontsize=7)
  handles,labels=axes[0].get_legend_handles_labels()
- fig.subplots_adjust(left=.19,right=.99,top=.9,bottom=.22,hspace=.32)
+ fig.subplots_adjust(left=.19,right=.93,top=.9,bottom=.22,hspace=.32)
  fig.legend(handles,labels,loc='lower center',bbox_to_anchor=(.5,.015),ncol=2,frameon=False)
  fig.suptitle(f'{network.title()} network · n=5 per point',y=.99,fontsize=8.5)
  fig.savefig(out/f'main-lcp-{network}-column.png',dpi=350)
