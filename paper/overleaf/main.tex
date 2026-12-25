@@ -1,0 +1,221 @@
+\documentclass[11pt,a4paper,twocolumn]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[a4paper,margin=1.25in]{geometry}
+\usepackage{newtxtext,newtxmath}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{cite}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{caption}
+
+% Single spacing and compact two-column formatting matching ICETCSIT 2027 poster
+\linespread{1.0}
+\setlength{\columnsep}{0.25in}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\captionsetup{font=footnotesize,skip=2pt}
+
+\titleformat{\section}{\normalfont\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{7pt}{2pt}
+
+\begin{document}
+
+\twocolumn[
+  \begin{center}
+    {\fontsize{14}{17}\selectfont\bfseries
+      A Controlled Local Study of Web Rendering Modes and a Held-Out Page Selector\par}
+    \vspace{5pt}
+    {\fontsize{12}{14}\selectfont Nihal T\par}
+    \vspace{2pt}
+    {\fontsize{10}{12}\selectfont Independent Researcher\par}
+  \end{center}
+  \vspace{7pt}
+  {\normalsize\bfseries Abstract}\par
+  \vspace{2pt}
+  Web rendering strategies trade initial display speed against data freshness and server work.
+  This study compares client-side rendering (CSR), server-side rendering (SSR), static site generation (SSG),
+  and revalidating caches in Next.js and Nuxt using a shared versioned API and three matched workloads.
+  A frozen main benchmark collected 480 valid local browser visits across two network and two CPU emulation targets
+  (five repeats per cell); 1 invalid attempt was retained separately.
+  On the fast profile, pooled LCP medians (CSR/SSR/SSG/warm ISR or SWR) were 350/128/126/126~ms in Next.js
+  and 372/126/128/130~ms in Nuxt.
+  On the slow profile, medians were 1770/664/668/668~ms and 2010/670/670/676~ms, respectively.
+  A constrained page selector trained on 360 visits achieved 6~ms median regret across 120 internally held-out visits,
+  whereas fixed SSR achieved 0~ms median regret.
+  Follow-up local experiments examined Lighthouse navigation, concurrent HTTP load, scripted clicks,
+  backend API delay, and a historical public product snapshot.\par
+  \vspace{4pt}
+  Keywords: web rendering; CSR; SSR; SSG; ISR; LCP; held-out validation\par
+  \vspace{10pt}
+]
+
+\section{1. Introduction}
+Modern web applications can assemble HTML in the browser, on each server request, at build time,
+or through a revalidating cache. Each option changes where computation runs, how quickly main content appears,
+and how soon source updates become visible. Earlier rendering comparisons often vary the framework, backend,
+or workload simultaneously~\cite{kermo2026rendering,pati2025nextjs,savenko2025nextjs,kowalczyk2024seo,fahrudin2025laravel,vepsalainen2025webperf,iskandar2020rendering}.
+
+This study compares four rendering modes across two frameworks under controlled network, CPU, backend-delay,
+and freshness conditions, and evaluates a transparent page-selection rule on held-out scenarios.
+Three research questions guide the work. RQ1 examines how the four modes affect browser Largest Contentful Paint (LCP)
+under emulated network and CPU profiles. RQ2 observes how a source data update propagates through SSR, SSG,
+and revalidating caches. RQ3 tests whether a selector trained without reserved slow-network scenarios approaches
+the best eligible LCP and compares it against fixed baselines and a manual page map.
+An earlier 216-visit pilot informed the design of this protocol, while all main observations are newly collected.
+
+\section{2. Related Work}
+Kermo and D\v{z}elihod\v{z}i\'{c} compared CSR, SSR, and hybrid rendering on an event-booking application backed by a
+common server stack~\cite{kermo2026rendering}. Pati and Zaki evaluated Next.js and React across network and CPU profiles,
+examining both performance and SEO~\cite{pati2025nextjs}. Savenko and Babii studied optimization strategies in Next.js,
+combining SSR, ISR, edge middleware, and code splitting with prefetching for large-scale applications~\cite{savenko2025nextjs}.
+
+Kowalczyk and Szandala compared single-page, multi-page, and isomorphic rendering for SEO and crawlability,
+finding that delivering initial HTML from the server narrows the visibility gap~\cite{kowalczyk2024seo}.
+Fahrudin et al.\ compared frontend rendering strategies in Laravel applications~\cite{fahrudin2025laravel}.
+Veps\"{a}l\"{a}inen et al.\ reviewed web performance optimization techniques, highlighting hydration overhead and
+Core Web Vitals when evaluating framework abstractions~\cite{vepsalainen2025webperf}.
+Iskandar et al.\ compared client and server rendering on a simpler interface~\cite{iskandar2020rendering}.
+
+Across these studies, the combination of a within-framework four-route matrix, three matched workloads,
+explicit cache-state verification, and a whole-scenario policy holdout remains underexplored in the reviewed set.
+Revalidation behavior follows HTTP stale-while-revalidate (SWR) principles in RFC~5861~\cite{nottingham2010rfc5861}
+and the official Next.js and Nuxt documentation~\cite{nextjs_isr_docs,nuxt_rendering_docs}.
+
+\section{3. System and Experimental Design}
+Application. A deterministic Node API served a versioned 48-product catalogue and article.
+Production builds of Next.js and Nuxt implemented content, catalogue, and interactive cart routes in CSR, SSR,
+SSG, and a revalidating route (Next.js ISR or Nuxt Node-server SWR). Visible product text, card counts,
+CSS source, and interaction flows matched across frameworks, though generated HTML shells and byte sizes differed.
+Cart state stayed client-side in every mode. All services ran over loopback on one macOS arm64 host.
+
+Mode semantics. CSR constructs content in the browser after loading JavaScript; SSR renders HTML per request;
+SSG serves build-time HTML. Next.js ISR prebuilt its initial output, whereas Nuxt local SWR generated output on
+the first request. To measure warm-cache navigation consistently, each revalidating route received two direct HTTP
+prewarm reads immediately before every fresh browser visit, with response headers logged.
+
+Main benchmark plan. A frozen 480-row schedule covered two frameworks $\times$ four modes $\times$ three workloads
+$\times$ fast/slow networks $\times$ nominal CPU $1\times$/$6\times$ $\times$ five repetitions.
+Framework and mode order were randomized within workload--network--CPU--repetition blocks at a $390 \times 844$ viewport.
+A 256~KiB loopback calibration transfer took about 258~ms (fast target: 10~Mbps, 40~ms RTT) and 1615~ms
+(slow target: 1.6~Mbps, 300~ms RTT). The nominal $6\times$ CPU setting yielded about $3\times$ slowdown on a calibration loop.
+
+Instrumentation and analysis. Headless Chrome via Playwright recorded PerformanceObserver LCP (with element tag
+and text), CLS, First Contentful Paint (FCP), Navigation Timing TTFB, encoded transfer bytes, API version,
+commit hash, and a trace zip per visit. Valid runs required HTTP~200, positive paint and TTFB values,
+source version~1, a nonempty trace, and prewarm records for ISR/SWR. Mode summaries pool five repeats per cell
+(96 cells). Within-framework effects compare each non-CSR mode against CSR inside 120 matched four-mode blocks
+using medians, observed ranges, and 5000-resample stratified bootstrap intervals.
+
+Supplementary checks. After completing the main benchmark, five separate local protocols were frozen before
+their own runs: 72 Lighthouse mobile-simulation audits~\cite{lighthouse_throttling}, 160 scripted pointer clicks (v2),
+24 k6 HTTP load cells at 1, 5, and 20 virtual users~\cite{k6_metrics}, 96 visits using a 48-product UCI Online Retail
+snapshot~\cite{chen2015retail}, and 80 Next.js visits routed through a 200~ms API-delay proxy.
+Each dataset is archived and analyzed separately.
+
+\section{4. Rendering Results}
+Data quality. Every planned index yielded one valid main observation; 1 invalid attempt (a Nuxt SWR run showing
+stale version~2) was preserved in the raw archive and replaced with a new run ID.
+All valid visits share one browser version, Git commit, and fixture hash. The earlier 216 pilot visits remain separate.
+
+Fast network. Pooling three workloads and two CPU targets (30 visits per framework and mode), Next.js
+CSR/SSR/SSG/warm ISR LCP medians were 350/128/126/126~ms. Nuxt CSR/SSR/SSG/warm SWR medians were
+372/126/128/130~ms. Median matched SSR--CSR differences were $-228$~ms (interval $[-228, -218]$) in Next.js
+and $-242$~ms (interval $[-244, -240]$) in Nuxt. Fig.~\ref{fig:fast} displays all 24 fast-network mode cells with observed ranges.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=2.58in]{main-lcp-fast-column.png}
+  \caption{Fast-network LCP cell medians and observed ranges ($n = 5$ per point). The fourth route was prewarmed.}
+  \label{fig:fast}
+\end{figure}
+
+Slow network. Next.js LCP medians were 1770/664/668/668~ms, and Nuxt medians were 2010/670/670/676~ms
+(Fig.~\ref{fig:slow}). Median matched SSR--CSR differences were $-1106$~ms (interval $[-1106, -1102]$)
+and $-1340$~ms (interval $[-1344, -1336]$), respectively. Framework shell and bundle differences confound direct
+cross-framework comparisons, so primary mode effects are read within each framework.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=2.58in]{main-lcp-slow-column.png}
+  \caption{Slow-network LCP cell medians and observed ranges ($n = 5$ per point).}
+  \label{fig:slow}
+\end{figure}
+
+\section{5. Freshness and Page Selection}
+Freshness sequence. In a controlled update probe, the API changed from version~1 to~2.
+Both SSR routes served version~2 immediately, whereas SSG stayed at version~1.
+After the five-second revalidation interval, Next.js ISR and Nuxt SWR served stale version~1 once
+and then refreshed to version~2 on subsequent requests. A separate scripted-click supplement superseded
+an earlier 24-trial polling cart probe.
+
+Policy design. The selector trained on 360 visits, holding out all 120 slow-network, nominal CPU~$6\times$ visits
+across six framework--workload groups. Catalogue SSG was marked ineligible to reflect a five-second freshness
+requirement. A 20~ms near-tie band and deterministic tie preferences were frozen prior to main collection.
+For each framework--workload--network combination, the rule picked the eligible mode with the lowest training median LCP.
+
+Holdout results. Selected slow-network modes were Next: content ssg, catalogue isr, interactive ssg;
+Nuxt: content ssg, catalogue isr, interactive ssg. Across the six held-out groups, median regret
+against the measured best eligible mode was 6~ms, and 6/6 groups stayed within 20~ms of that best.
+Fixed SSR achieved 0~ms median regret, compared with 4~ms for fixed ISR/SWR and 1244~ms for fixed CSR.
+The selector therefore did not outperform fixed SSR on this metric. Against the frozen manual map
+(SSG content, ISR/SWR catalogue, CSR interactive), manual-minus-selected LCP had median 0~ms
+(interval $[0, 1242]$~ms). Both agreed on four groups; choosing SSG over CSR for interactive pages reduced LCP
+by 1136~ms in Next.js and 1348~ms in Nuxt.
+
+\section{6. Supplementary Results}
+Lighthouse navigation. Using Lighthouse 13.9.1 mobile simulation~\cite{lighthouse_throttling}, all 72 audits
+completed with zero TBT and CLS. Content-page LCP medians were 2103/602~ms for Next.js CSR/SSR and 751/751~ms for Nuxt CSR/SSR.
+
+Historical product data. Replacing synthetic product names and prices with a 48-product UCI Online Retail
+snapshot~\cite{chen2015retail} across 96 visits produced a 4~ms median absolute LCP difference from matched
+synthetic cells (32 pairs). CSR stayed slower than the best non-CSR mode in all eight scenario groups,
+while small near ties among SSR, SSG, and warm caches occasionally reordered.
+
+Concurrent HTTP load. The 24 k6 cells~\cite{k6_metrics} executed 29,995 measured-window requests with zero HTTP failures.
+At 20 virtual users, p95 document response duration was 32.9/4.8~ms for Next.js SSR/SSG and 14.1/4.5~ms
+for Nuxt SSR/SSG. Per-cell throughput and CPU/RSS samples are released in the archive.
+
+Scripted click interaction. The corrected 160-trial click study measured time from pointerdown to cart DOM mutation
+and to a second animation-frame callback (a custom post-paint opportunity proxy). In Next.js CSR on the fast profile,
+the DOM-update median rose from 1.2~ms (CPU~$1\times$) to 3.6~ms (CPU~$6\times$), while the double-frame proxy fell
+from 35.1 to 28.5~ms. Twenty-one earlier DOM-only v1 attempts were excluded and archived.
+
+Backend API delay. In 80 Next.js visits using a 200~ms API proxy, CSR LCP medians rose 156~ms (catalogue)
+and 164~ms (interactive), with unchanged document TTFB. SSR LCP rose 164~ms and 172~ms, accompanied by about
+169~ms higher document TTFB. SSG and warm ISR LCP shifted by only 0--12~ms.
+
+\section{7. Threats to Validity}
+All measurements ran on one macOS arm64 host over loopback with three simple workloads, one mobile viewport,
+and one browser build; no CDN, real network path, or mobile hardware was used.
+The nominal $6\times$ CPU setting delivered roughly $3\times$ slowdown on a calibration loop, so emulation results
+do not map directly to physical devices. Prewarming does not eliminate the cold-state difference between
+prebuilt Next.js ISR and first-request Nuxt Node SWR, and one freshness cycle cannot characterize staleness distributions.
+
+The whole-scenario holdout shares the same application and host as training, making it an internal rather than
+external validation. The 20~ms near-tie threshold is a design rule rather than statistical equivalence,
+and the selector optimizes LCP without a server-cost weight. All five supplementary datasets were planned
+after main outcomes were observed. Lighthouse simulates throttling under a different model than CDP and is
+not pooled with the main matrix. The k6 test covers one 30-second run per cell with generator and server sharing
+a host; it measures HTTP responses rather than browser rendering or saturation capacity, and sampled CPU/RSS
+values do not yield isolated per-request server cost. The UCI product snapshot is a historical convenience sample
+with synthetic category labels, not external deployment validation. Finally, the double-frame click proxy
+exhibits frame-scheduling reversal under CPU throttling and is not field Interaction to Next Paint (INP),
+and SEO ranking, accessibility, and real-user traffic were not evaluated.
+
+\section{8. Conclusion}
+This study presents reproducible local measurements for CSR, SSR, SSG, and revalidating caches across Next.js
+and Nuxt, together with a constrained page selector evaluated on internally held-out scenarios.
+SSR, SSG, and prewarmed caches substantially outperformed CSR on LCP within each framework, especially on the
+slow profile. The selector stayed within 20~ms of the best eligible mode across all six held-out groups,
+but fixed SSR achieved lower median regret (0 vs.\ 6~ms). Supplementary checks clarify how Lighthouse simulation,
+HTTP load, scripted DOM updates, backend delay, and real product text behave in this setup.
+Evaluating multiple hosts, live networks, richer applications, repeated load trials, and field interaction
+metrics remains necessary for generalizable recommendations.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}
