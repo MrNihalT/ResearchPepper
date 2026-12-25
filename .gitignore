@@ -21,3 +21,11 @@ paper/rendered-full/
 paper/contact-sheet.png
 __pycache__/
 *.pyc
+# Local AI agent instructions and session logs (kept locally, not pushed)
+AGENTS.md
+CLAUDE.md
+CODEX.md
+CHANGELOG.md
+DECISIONS.md
+HANDOFF.md
+PROGRESS.md

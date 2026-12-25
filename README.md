@@ -1,6 +1,6 @@
 # Web rendering research
 
-This repository implements the phased plan in [CODEX.md](CODEX.md). It contains a **two-framework, four-route main local study** with a whole-scenario internal model holdout, an earlier exploratory pilot, and an editable five-page full paper for Nihal T, Independent Researcher, to review. The selector did not beat fixed SSR on held-out median regret. Later local Lighthouse, interaction, load, backend-delay and real-data checks are archived separately. [PROGRESS.md](PROGRESS.md) gives each phase's current gate state.
+This repository contains a **two-framework, four-route main local study** with a whole-scenario internal model holdout, an earlier exploratory pilot, the editable five-page full paper ([paper/main.docx](paper/main.docx)), its PDF render ([paper/review.pdf](paper/review.pdf)), and an Overleaf LaTeX bundle ([paper/overleaf/](paper/overleaf/)) for Nihal T, Independent Researcher. The selector did not beat fixed SSR on held-out median regret. Later local Lighthouse, interaction, load, backend-delay and real-data checks are archived separately under `reproducibility/` and `data/supplement/`.
 
 ## See the pages and items
 
