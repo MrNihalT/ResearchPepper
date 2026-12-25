@@ -369,3 +369,13 @@ Impact: Strengthens literature coverage and prose readability with zero changes 
 Limitations/known failures: Full PDF text was not read for Savenko2025, Kowalczyk2024, Fahrudin2025, or Vepsalainen2025 (only verified metadata/abstract summaries were used for high-level statements). Overleaf `.tex` was checked structurally but not compiled with `pdflatex` locally (not installed on host). Official plagiarism screening (Turnitin/iThenticate) and venue AI-disclosure compliance remain author/venue steps.
 Commit: this release commit.
 Next: Nihal T reviews `paper/review.pdf` / `paper/main.docx` (and optionally compiles `paper/overleaf/` on Overleaf), verifies ICETCSIT instructions, applies any AI-use disclosure rule, and submits.
+
+## 2026-12-25T15:40:00+05:30 — Phase 20 — Agent: Antigravity — Change ID: CHG-0038
+Goal: Add the public GitHub repository URL (`https://github.com/MrNihalT/ResearchPepper`) in a Data Availability section and remove vague "released" wording.
+Changed: `paper/build_full.py`, `paper/main.docx`, `paper/review.pdf`, `paper/overleaf/main.tex`, `paper/full-review-notes.md`, `PROGRESS.md`, and `HANDOFF.md` (`HND-0005`).
+Reason: Reviewer flagged missing link for "released"/"archived" data; researcher supplied public repo `https://github.com/MrNihalT/ResearchPepper` (verified reachable via `git ls-remote`, already holding `e7f1f82`).
+Verification: `grep -ci "released"` returned 0 for both `build_full.py` and `main.tex`. Rebuilt `paper/main.docx` and re-rendered `paper/review.pdf` (5 balanced A4 pages; page 5 visually inspected — URL renders on one unbroken line). Hashes: `paper/main.docx` `858b927e34e5ab26b7ded29f3cc3f385df26e1494ffff148bcc0fe0a6f65587a`; `paper/review.pdf` `f7a335945c91d56542bcf1ebdaa2d71b5f66df06e319ee4d069593dc93dd28b5`; `paper/overleaf/main.tex` `d4501dddab609261d69953038b18f95ba2aa134c30556c95bab32b65a091056a`.
+Impact: Resolves missing data-availability link without altering any experimental result.
+Limitations/known failures: Push this new commit to GitHub so `main.docx`/`review.pdf`/`overleaf/main.tex` on GitHub include the link. Researcher must notify the ICETCSIT coordinator that the final paper's title and scope were refined from the initial proposal abstract.
+Commit: this release commit.
+Next: Push commit to GitHub, send coordinator note about updated title/abstract scope, and submit `paper/main.docx`.

@@ -278,7 +278,7 @@ BLOCKS = [
         f"for Next.js SSR/SSG and "
         f"{float(cell(load_rows, framework='nuxt', mode='ssr', vus=20)['http_duration_p95_ms']):.1f}/"
         f"{float(cell(load_rows, framework='nuxt', mode='ssg', vus=20)['http_duration_p95_ms']):.1f} ms "
-        f"for Nuxt SSR/SSG. Per-cell throughput and CPU/RSS samples are released in the archive."
+        f"for Nuxt SSR/SSG. Per-cell throughput and CPU/RSS samples are available in the repository archive."
     )),
     ('para', (
         f"Scripted click interaction. The corrected 160-trial click study measured time from pointerdown to cart DOM mutation "
@@ -324,6 +324,11 @@ BLOCKS = [
         'Evaluating multiple hosts, live networks, richer applications, repeated load trials, and field interaction '
         'metrics remains necessary for generalizable recommendations.'
     )),
+    ('head', 'Data Availability'),
+    ('para', (
+        'Source code, benchmark plans, raw data archives, analysis scripts, and replay tools are publicly available at:'
+    )),
+    ('url', 'https://github.com/MrNihalT/ResearchPepper'),
     ('head', 'References'),
 ] + [('ref', r) for r in REFS]
 
@@ -369,6 +374,10 @@ def build_with_python_docx(out: Path) -> None:
             p.add_run(content).bold = True
         elif kind == 'para':
             doc.add_paragraph(style='Normal').add_run(content)
+        elif kind == 'url':
+            p = doc.add_paragraph(style='Normal')
+            p.paragraph_format.space_after = Pt(4)
+            p.add_run(content).font.size = Pt(9.5)
         elif kind == 'cols':
             body = doc.add_section(WD_SECTION_START.CONTINUOUS)
             body.top_margin = body.bottom_margin = body.left_margin = body.right_margin = Inches(1.25)
@@ -469,6 +478,11 @@ def build_with_stdlib_template(out: Path) -> None:
             )
         elif kind == 'para':
             parts.append(f'<w:p><w:r><w:t xml:space="preserve">{escape(content)}</w:t></w:r></w:p>')
+        elif kind == 'url':
+            parts.append(
+                f'<w:p><w:pPr><w:spacing w:after="80"/></w:pPr>'
+                f'<w:r><w:rPr><w:sz w:val="19"/></w:rPr><w:t>{escape(content)}</w:t></w:r></w:p>'
+            )
         elif kind == 'cols':
             parts.append(f'<w:p><w:pPr>{sect_blocks[0]}</w:pPr></w:p>')
         elif kind == 'fig':

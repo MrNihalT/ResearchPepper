@@ -176,7 +176,7 @@ while small near ties among SSR, SSG, and warm caches occasionally reordered.
 
 Concurrent HTTP load. The 24 k6 cells~\cite{k6_metrics} executed 29,995 measured-window requests with zero HTTP failures.
 At 20 virtual users, p95 document response duration was 32.9/4.8~ms for Next.js SSR/SSG and 14.1/4.5~ms
-for Nuxt SSR/SSG. Per-cell throughput and CPU/RSS samples are released in the archive.
+for Nuxt SSR/SSG. Per-cell throughput and CPU/RSS samples are available in the repository archive.
 
 Scripted click interaction. The corrected 160-trial click study measured time from pointerdown to cart DOM mutation
 and to a second animation-frame callback (a custom post-paint opportunity proxy). In Next.js CSR on the fast profile,
@@ -214,6 +214,10 @@ but fixed SSR achieved lower median regret (0 vs.\ 6~ms). Supplementary checks c
 HTTP load, scripted DOM updates, backend delay, and real product text behave in this setup.
 Evaluating multiple hosts, live networks, richer applications, repeated load trials, and field interaction
 metrics remains necessary for generalizable recommendations.
+
+\section{Data Availability}
+Source code, benchmark plans, raw data archives, analysis scripts, and replay tools are publicly available at
+\url{https://github.com/MrNihalT/ResearchPepper}.
 
 \bibliographystyle{IEEEtran}
 \bibliography{references}

@@ -53,3 +53,9 @@ Checks/results: 13 verified references (IEEE Access 2024/2025, IEEE ICEEIE 2025,
 Limits: Four newly cited papers used verified metadata/abstract summaries rather than full-text reading (no detailed quantitative claims imported from them). Local `pdflatex` is absent, so `paper/overleaf/main.tex` should be compiled on Overleaf if used. Use institutional/venue Turnitin or iThenticate for official similarity scoring, and follow any venue AI-use disclosure rule truthfully.
 
 Next smallest task: Nihal T reads `paper/review.pdf` / `paper/main.docx`, optionally compiles `paper/overleaf/` on Overleaf as a backup PDF, checks exact ICETCSIT 2027 submission instructions, and submits `paper/main.docx` (Word format per poster).
+
+## 2026-12-25T15:40:00+05:30 — HND-0005 — From Antigravity to Nihal T / next agent
+
+Phase/status: Added Data Availability section with `https://github.com/MrNihalT/ResearchPepper` and replaced "released in the archive" wording in `paper/build_full.py`, `paper/main.docx`, `paper/review.pdf`, and `paper/overleaf/main.tex` (CHG-0038). Page 5 verified visually (5 balanced A4 pages, unbroken URL line).
+
+Next smallest task: Push the new commit to `https://github.com/MrNihalT/ResearchPepper`, notify the ICETCSIT coordinator of the refined title/abstract scope compared with the initial November proposal abstract, and submit `paper/main.docx`.
