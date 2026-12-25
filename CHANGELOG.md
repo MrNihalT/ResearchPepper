@@ -379,3 +379,13 @@ Impact: Resolves missing data-availability link without altering any experimenta
 Limitations/known failures: Push this new commit to GitHub so `main.docx`/`review.pdf`/`overleaf/main.tex` on GitHub include the link. Researcher must notify the ICETCSIT coordinator that the final paper's title and scope were refined from the initial proposal abstract.
 Commit: this release commit.
 Next: Push commit to GitHub, send coordinator note about updated title/abstract scope, and submit `paper/main.docx`.
+
+## 2026-12-25T15:55:00+05:30 — Phase 22 — Agent: Antigravity — Change ID: CHG-0039
+Goal: Record the researcher-reported full-paper submission to ICETCSIT 2027.
+Changed: `PROGRESS.md`, `CODEX.md`, `CHANGELOG.md`, `HANDOFF.md` (`HND-0006`).
+Reason: Nihal T confirmed in chat that the full paper was submitted.
+Verification: No manuscript, code, or data files modified. Submission status is recorded as researcher-reported until organizer receipt confirmation arrives.
+Impact: Closes active submission preparation; retains pending receipt/review follow-up.
+Limitations/known failures: Push commits `76c7072` and this log commit to GitHub if not yet pushed so the public repo matches the submitted manuscript.
+Commit: this log commit.
+Next: Save organizer receipt confirmation and prepare for any revision/registration/presentation request (Jan 1, 2027 registration / Jan 12, 2027 conference per poster).
